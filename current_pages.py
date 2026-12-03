@@ -26,7 +26,11 @@ def render(content,models,tracks,rows,page,intro,gh):
   status=m['admission']['status'];runtime=m['runtime']
   label='Excluded: required observations' if status=='excluded' else 'Inference verified' if status=='inference_verified' else 'Validation in progress'
   cards.append(f'<article class="model-card"><a class="model-card-image" href="/models/{name}/" aria-label="{e(m["display_name"],quote=True)}">{model_image(m)}</a><h3><a href="/models/{name}/">{e(m["display_name"])}</a></h3><p>{e(m.get("organization",""))}</p><p>{label}</p></article>')
-  text=f'<p><strong>{label}</strong></p><p>{e(m["admission"].get("reason",""))}</p><p><a href="{m["adapter_repository"]}">Independent model repository ↗</a> · <a href="{runtime.get("source_repository",m["adapter_repository"])}">Upstream model ↗</a></p><h2>Checkpoint</h2><p>SHA256 <code>{runtime["weights_sha256"]}</code></p>'
+  text=f'<p><strong>{label}</strong></p><p>{e(m["admission"].get("reason",""))}</p><p><a href="{m["adapter_repository"]}">Independent model repository ↗</a> · <a href="{m.get("author_source",runtime.get("source_repository",m["adapter_repository"]))}">Upstream model ↗</a></p>'
+  if m.get('description'):text+='<p>'+e(m['description'])+'</p>'
+  if m.get('training_data'):
+   training=m['training_data'];text+='<h2>Training data</h2><p>'+e(training['description'])+'</p><p><a href="'+e(training['source'],quote=True)+'">Author documentation ↗</a></p>'
+  text+=f'<h2>Checkpoint</h2><p>SHA256 <code>{runtime["weights_sha256"]}</code></p>'
   origin=m.get('checkpoint_origin',{})
   if origin.get('status')=='author_release_verified':
    text+=f'<p><a href="{e(origin["author_release_url"],quote=True)}">Official author release ↗</a></p><p>{e(origin.get("verification_scope",""))}</p>'
@@ -44,7 +48,7 @@ def render(content,models,tracks,rows,page,intro,gh):
   evidence=json.loads((content/'evidence'/r['evidence_file']).read_text())
   text=f'<p>{r["passed"]:,}/{r["total"]:,} successful motions · {r["completion_pct"]:.2f}% completion</p><p>Protocol <code>{e(evidence["protocol_id"])}</code></p><p>Result SHA256 <code>{evidence["result_sha256"]}</code></p>'
   text+='<p>MPKPE (Mean Per-Keypoint Position Error) measures the 3D Euclidean distance between actual and reference keypoint positions. The protocol defines these keypoints at robot body-frame origins: 14 points for G1. Errors are averaged over keypoints and scoring samples within each motion, then motions are weighted equally. Results report full-motion and first-failure-prefix scores with no alignment, XY alignment, and XY + yaw alignment. XY alignment removes pelvis horizontal translation while retaining height error. Leaderboard values are reported in millimetres (mm).</p>'
-  for span,title in [('prefix','Prefix through first failure'),('full','Full motion')]:
+  for span,title in [('full','No termination · Entire motion'),('prefix','Early termination · Until first failure')]:
    anchor='none' if span=='full' else 'early'
    text+=f'<h2 id="{anchor}">{title}</h2><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody>'
    for key,value in evidence['summary'][span].items():
@@ -54,6 +58,10 @@ def render(content,models,tracks,rows,page,intro,gh):
     text+=f'<tr><td>{e(label)}</td><td>{value:.5f} {unit}</td></tr>'
    text+='</tbody></table>'
   text+=f'<h2>Evidence</h2><p><a href="/data/evidence/{r["evidence_file"]}">Source hashes and verification receipt (JSON) ↓</a></p><p>The receipt binds the full result and pose-trace manifest. Full artifacts remain with the evaluation output.</p>'
+  if evidence.get('author_comparison'):
+   comparison=evidence['author_comparison']
+   text+='<h2>Independent evaluation</h2><p>The leaderboard uses MotionChallenge’s independent run. The author-reported results and per-motion classification differences are retained in the evidence JSON.</p>'
+   text+='<p>MJWarp 3.11 GPU execution can produce numerical differences between repeated rollouts.</p><p><a href="'+e(comparison['issue'],quote=True)+'">Author submission ↗</a></p>'
   if evidence.get('reproduction'):
    repro=evidence['reproduction'];text+='<h2>Reproduction</h2><p>Independent pipeline run completed with matching identities. Numerical differences are recorded in the evidence JSON.</p>'
    if repro.get('summary_delta_second_minus_first'):text+='<pre><code>'+e(json.dumps(repro['summary_delta_second_minus_first'],indent=2))+'</code></pre>'

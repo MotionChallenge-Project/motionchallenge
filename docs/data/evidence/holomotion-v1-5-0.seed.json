@@ -1,0 +1,1118 @@
+{
+  "protocol_id": "seed-g1-29dof/mjwarp311/no-position-no-linear-velocity-v1",
+  "protocol_sha256": "55667e7ee930b0cab378f6cc911b82c1107482c8d242a4d48873845eb9c2d581",
+  "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+  "runtime_sha256": "2192617aed9012d5d1f5c19976a7995bb9016241ae69d2a67233a16462b11a19",
+  "source_sha256": {
+    "sdk.py": "e41424d995d56f7d2397fc35f0cf81bf06f71c72d12a41732e9ba69948752818",
+    "cli.py": "55b5bf5fcf050a56f7bd7fcb6e019e7d476e0560249297ea83ca721d830a6f3a",
+    "run.py": "4444771ebd372c33cf8ed562cb7cac281575d7a9b1e5e4743085c451621ae5d1",
+    "validation.py": "2be67e2134c5b454da39e4963f9e6225acf4a121aef5cbd4ce60761b8360811f",
+    "resources.py": "542c63aaa893f37ddbd16f8a7fab2b69a48871f4978587234480247212b52c88",
+    "verify.py": "3d615ca3f1a044d87819d0780bafe48ff1670f70e50281e44ca3150eb62f0aa8",
+    "__init__.py": "d3082677e4d28567d762c14eaf4142f9c8c52e255ef454915ce1c8dbbe189458",
+    "__main__.py": "3ab80264616855ad31e16e33a9f573ce3eeffb9f20954be32a0f5f786d0749f9",
+    "merge.py": "4c294f37da878a061edfce055185fb574a47322b81c28d56a6eb6d95882f11d9",
+    "physics.py": "287dcf2e048a02fd62f0aeee6eea1c9f8a7aa4c3c2f92ef6a4c2cb01c911f696",
+    "entrypoint.py": "6afbd2d587926eb36e7efcd5191e0a4b4d3bcd3a5176bc8f2dd35243400d7d67",
+    "adapters/kinematics.py": "0c0a063574f35b0128c87f0258c8abc54458591be15af8ef80453d19b14c5320",
+    "adapters/parallel.py": "191b91713b4c3dbb3ee41833bd184609141521cc70652ae311db798f0a89cf41",
+    "adapters/__init__.py": "6b21fac18eb2fc4321f898ac06f87b5b0af9b37b0893af4b62e9683e9112f9f0",
+    "adapters/configured.py": "2aa39d0bc511d224cf3d97528956475a23025e143da185bcc35a643937bf3f3e",
+    "adapters/onnx.py": "96a3ec32153ba6513694a2f626e783e70f82af05c61e0f55ecdffdab2ad83ba9",
+    "simulation/warp_physics.py": "dfb9fae9926c0547c5c65d516618ade9db220ad3ded9487404caa0d60505095d",
+    "simulation/array_kinematics.py": "6ce1ade185e538e21bf8a76b0522112edd0221563629b73ddc38e8bbf23e3acb",
+    "simulation/scoring_cache.py": "507a8fac09cc12bdeb6867442fe4a4f75ea396a70bd4b101917809af53f003bb",
+    "simulation/array_reference.py": "3a3604ffb450248e19be2b219e9cad6a44cf04ec638d4ff21a79e3731fddb473",
+    "simulation/tensor_reference.py": "c346f1f86af54510795380aec3495161063074ca3601a9c9c5ca1d574c107e24",
+    "simulation/__init__.py": "e55bc2093a4966a4477e94f208028b6a56d4338951a14df2692d4070d955b531",
+    "simulation/tensor_math.py": "d2e448ee3b87d4a56b4bfdc89382fd9875f447a3537c3d23e1b7be2e5e440c1a",
+    "simulation/batch_dispatch.py": "78db381df646a8eb3277d4e548b0b02ec1e6a59967c0779b2c697d1df45eb89e",
+    "simulation/vector_physics.py": "58534249e06f4d5e05fb8f8c41a6f721c3de0790ef2caa3ab748d7a9b7a40e87",
+    "simulation/physics.py": "0c196c4c19825fff2adb07793532dd657284edd71817d0a00bf2eb1db9ce07e6",
+    "networks/torch_graph.py": "6020028fdd1c1419af845ef99ed2c3b9ef493b8374a550a4885c709eb97106d5",
+    "networks/__init__.py": "4c5f9916a01bd744eb9782d883d0d2d4acfc938528b418b689365516e43928df",
+    "runtime/observations.py": "36549cd734a9cc424576db25dd8214a7b75160640e1f5c0f4ad9d33049cdfed5",
+    "runtime/progress.py": "b627caa0b89fe35ed3f0c4c965c83c048704cedcf8e2042a8af8e4b452ae08cd",
+    "runtime/cli.py": "d3e2bddaf8d0e2eeaf08b4077421a58e55e26b256c9826e2e30b0e048ea4be29",
+    "runtime/mjwarp_entrypoint.py": "8c5bc56123546a46d2f2e362b1c0d6f84d0704dfd6c71f1d8a1759aa337e237c",
+    "runtime/scaffold.py": "af83aed1371b7fe625c039b89c90ba5dc81846569c5edbde62dbec490ed46e24",
+    "runtime/__init__.py": "21d344df033463914ac6fbab0dbe11334506b830ddee789c7d22267473a7c406",
+    "runtime/loading.py": "49a565db0bd0e502dca07c4a8f60c853e749027f4d1363d01b92191cd8eda124",
+    "runtime/entrypoint.py": "5464fd9a57573f84cb9e26364b2bef41e8460c0ff6e31b9ddd9658cc2ad84081",
+    "runtime/policy.py": "dba0951443a4a54b4e98cf05e42c7697176f1b64774f7309425e2a59f18c255f",
+    "evaluation/paired.py": "752326fe44096f49fb5a4b68fe3e973fe577313b01b639dafc622b5d79e5cb18",
+    "evaluation/rescore.py": "ff09639bbf3dc2825162566696c2a7ee76d8bdbae3058772bc3f055cf381ef59",
+    "evaluation/tensor_run.py": "35d1b6161d8872dae3fbc9e24647ed7e5c9d155f5fe68a3854e10a49fd374666",
+    "evaluation/run.py": "701b0b6ddcd4f14d5156e455fbe9f2ad0b8a7e8d2f6c42bb89c680ae5cf13ff4",
+    "evaluation/verify.py": "e834c96f611925a549dec18534261105b0bb6e08bbd82e0a60edd6ba9f4b2dc8",
+    "evaluation/__init__.py": "24adeabfa8b0228055f0e21f14f7ae88ca553099729a6d5324959c8276cbb106",
+    "evaluation/regression.py": "be096acb9ff93552d02176ede6e1388b7567e30c304644f9d083d043af746629",
+    "evaluation/traces.py": "943723e8b093ec0505f7d33e6de9f92ce30d7a8802f7046168096cc5efd43303",
+    "evaluation/tensor_metrics.py": "4c342724dbcfb9bdbe0c0881d60de44a8d071690fb8687a292d3d9d59ee13525",
+    "evaluation/array_traces.py": "8f6729c5dd27999f70a2aabccb04ea733c741b90a8ab4c31785191c5b00e6ef8",
+    "evaluation/alignment.py": "a136a30b5afd8771f6918335cc0743065d74a6bbb02d6b420cc50f74043d4efd",
+    "evaluation/batch_metrics.py": "f2987bbf148c48e10d618deffb0584d4837c94147c4f81563b1b95491f9a6539",
+    "evaluation/reproduction.py": "253fe24a6f21f9ce3695cb35f6952ee1021f1efedae1b23201e50cf8ea23c008",
+    "evaluation/tensor_verify.py": "52e907acfd91465ea80c8e42bfc86e1f9449fd64dbf176e6e48502a970f00a6a",
+    "evaluation/merge.py": "017549a53b1c0e6bed36340f49c28ef87cfed15622f75c504feebfb5d4aa49ae",
+    "evaluation/metrics.py": "1a7eafd08de6c12bd25e5c2ffb087c085b9ac1e16f8ea7d28856d88f4a73a2e3",
+    "evaluation/accumulator.py": "5ea3913f8b0dae36ab85eabd5c8f876e4ae380075997a6fcf4eacf90f4b247cf",
+    "data/prepare_v3.py": "8b41cecabc35d79b276311660d53efbbc0cf1475c898c4e969601c6fee141bfb",
+    "data/bones.py": "164aa2f73efd7714cc7772f037563a85886951affdd6229d7690dc716ff63853",
+    "data/prepare.py": "aaa70926d7d91837104762eea3c310f0ef1701975d7a3accfd8e1ff0e317d973",
+    "data/array_reference.py": "7080c3721afb0e54a47d8c87ff5c770864c9eb9f392a51fcfc74afa53fd14e10",
+    "data/lerobot.py": "1b315db976adeb066b25cd078a1c22d048764b676b6041742312bf9d3a6dac82",
+    "data/__init__.py": "f7915c29e75dd7f4922505e3ee403e17bb86fc289e52b57f6dfbdbba73c4beab",
+    "data/bodies.py": "b0e3ed2ecefc55f0530aee8cfcbb20c8aaa9cd3b4ebc53b02469bba167b99df4",
+    "data/reference.py": "fcc1fa03676d3bdade248322d37e64dd6c2b2a3587fee88703bb9a1b567e06ac",
+    "data/selection.py": "bd830010c0d04068b4e09ac5945762bd23b73bf6f03c4129630eb93ea9e06544",
+    "data/dataset.py": "7e0786ac88925aa5f4cb0d6f5917b66cd1b93283d4df6ba2a80f2e06d4c055d6"
+  },
+  "adapter_sha256": {
+    "convert_weights.py": "b63fda73b78cf92d9b6b3a8f1a2ae275e776b7bac5c2fe185d115914a5ac5e6c",
+    "evaluate.py": "904d5d231d7f9c7ab820ec8f2b4e3d6c92693e11e2576ab9816f320916818726",
+    "validate_inference.py": "e91c4dc0627180b7113c84703ce83092dabe30e63624e093c0c989755378b61a",
+    "tensor_adapter.py": "499dc9715cdb1972e0a3d72e4c958d29c78004b9893d6cfaeed147a9d920b33e"
+  },
+  "converted_weights_sha256": {
+    "policy.pt": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "conversion-receipt.json": "56d3f12003bdf9682ff6797efd143a01c2809fccf4df42554aec5afbc066dbe1"
+  },
+  "dataset_identity": {
+    "dataset": "seed",
+    "converter_sha256": "aaa70926d7d91837104762eea3c310f0ef1701975d7a3accfd8e1ff0e317d973",
+    "pose_format": "xyz-xyzw-joints-f32",
+    "source_sha256": "52580ea8bced72ea9e2ff1e7b68f01c51c7f1099581e9a46b7c87e1dec106d8a",
+    "selection_sha256": "1c1c9cd881aa48a591f0ae81318efa557673129a765225c235a89c8e6fe5d809",
+    "key": "289a3c3bb3890f12acfbe8f2fe018c9bd1c1772623418e010e7c1336d7cc635f",
+    "joint_names": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "fps": 120.0,
+    "poses_sha256": "0b34d218c9ae98b755de9232f83da6708137681ce953f6d5c97f28f1b916274d",
+    "preparation": {
+      "workers": 8,
+      "source_validation_seconds": 26.529991544783115,
+      "conversion_and_output_hash_seconds": 594.7972287610173,
+      "total_seconds": 621.3272269032896
+    }
+  },
+  "engine": {
+    "backend": "mjwarp",
+    "precision": "torch.float32",
+    "versions": {
+      "mujoco": "3.11.0",
+      "mujoco-warp": "3.11.0",
+      "warp-lang": "1.18.0",
+      "torch": "2.14.1"
+    },
+    "worlds": 4096,
+    "substeps": 4,
+    "nconmax": 100,
+    "njmax": 4096,
+    "cuda_graph": true
+  },
+  "control_period_s": 0.02,
+  "physics_dt_s": 0.005,
+  "summary": {
+    "success_count": 128559,
+    "completion": 0.9952105187147516,
+    "full": {
+      "mpkpe_world_m": 0.0766599727221363,
+      "mpkpe_xy_aligned_m": 0.01766021047754928,
+      "mpkpe_xy_yaw_aligned_m": 0.016807792043378594,
+      "joint_mae_rad": 0.04714005018727087,
+      "anchor_height_error_m": 0.007794474884998246,
+      "anchor_gravity_z_error": 0.004621496908883683
+    },
+    "prefix": {
+      "mpkpe_world_m": 0.07538248426993586,
+      "mpkpe_xy_aligned_m": 0.017548931497205968,
+      "mpkpe_xy_yaw_aligned_m": 0.01671166420633756,
+      "joint_mae_rad": 0.04707774739372173,
+      "anchor_height_error_m": 0.0077391783041810295,
+      "anchor_gravity_z_error": 0.004455017207081476
+    }
+  },
+  "timing": {
+    "rollout_s": 3996.9368703588843,
+    "vector_steps": 11620,
+    "parallel_envs": 4096,
+    "active_transitions": 47369836,
+    "mean_vector_step_ms": 343.9704707709883,
+    "transitions_per_s": 11851.534696805624,
+    "scope": "policy, physics, scoring and slot refill; excludes setup and initial reset; includes traces when enabled"
+  },
+  "traces": [
+    {
+      "path": "trace-00000.npz",
+      "sha256": "e706100faa3f11424c5ffc4133660eb1f7bcb2b27c2ee776a9c811a132d3fecf",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00001.npz",
+      "sha256": "2e998a5f0f16bbcf0a99c86c4c298df8275b56c0b149c6541575aa0f60f53d22",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00002.npz",
+      "sha256": "823b21f1efdf4d7c4faccea54d2592cd33b06086b290a15746e27e2edfdd9e68",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00003.npz",
+      "sha256": "8a2530383b0d39a4d31e385db9fdfd6f2dc61f4d9c37a3d12b0df19d14d47c2d",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00004.npz",
+      "sha256": "65f6fa670c3cbe5e19251e324baa27128af66d15d071294fdbf96ddb4757a5d5",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00005.npz",
+      "sha256": "11e4a3db254c4b2c411050b79b5d58bb0e2c58045f23423a875e434e391748f4",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00006.npz",
+      "sha256": "3af6c7f0bb8d80ed88638c15c9902f8857c51009c9e6576a87c9ad333913786a",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00007.npz",
+      "sha256": "2c76cbb6b10d3266c8dc532c1c9564bdb73bc62e017b57af16a0e85b857b415c",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00008.npz",
+      "sha256": "f3a73e115957aad23977b9261c94b5c6918ab4a84e387ce2faaaee8fbaec6375",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00009.npz",
+      "sha256": "8dfe5295f12a0e09bcf85d3ac109f4c6b86d96b6409e157fbb111589c8e0e15a",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00010.npz",
+      "sha256": "bb6a1c082e1a15b052803455832f5f819e1bfd8246e87523e6fd389fd5fa466c",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00011.npz",
+      "sha256": "2c6addf84f278c76a78d4dedca04873b03009600d16a9da14f9e9823e6a9f53b",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00012.npz",
+      "sha256": "04a1e7203fdbb41ca94439d3d15f7e7a5888508ff8fc934f14e2f1db5205222a",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00013.npz",
+      "sha256": "814e799f0f7ca1f925929a800282647088afb5702ed643572f6691a7aedf4eb9",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00014.npz",
+      "sha256": "239695510153486093fedd5b44a1dd012ac21164f1c49fb1eed4b2d8de90f8e4",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00015.npz",
+      "sha256": "00e865596fea94d99deade3d11b0b84566ec722e5d5736fdbbb8571a981592af",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00016.npz",
+      "sha256": "83b8db41ebc2a86b8ce0fc57281a6ffa8dfe1ac7b047235359d9e477f5112274",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00017.npz",
+      "sha256": "17079e3c61cf0bb0d9a0bb4a2f4ff35804187ac039c300433e17a56b8ba367b0",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00018.npz",
+      "sha256": "f1ebcaae0dad3a4b133edabeb386f68fdafd0a1ad16752c5474d05a839187fed",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00019.npz",
+      "sha256": "f7167c3e672925da605dca576aceeacc8fa48e94dd40da3d0401e59a7ee0ddd6",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00020.npz",
+      "sha256": "9efb68357ea7fdc71a0fb24f69a4ea2cec6ed42fc525a01421c83fbc4c914831",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00021.npz",
+      "sha256": "5d0925147e2191082dc2e58afcfd6f6f921e2752a6d5f539fbe436f345f55957",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00022.npz",
+      "sha256": "7e044875df2d8ca9c20afbb0bc419794bb9dc1cf0e7a746ef6a4b4cfb2c2ad5b",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00023.npz",
+      "sha256": "315ca468179e5974df054bc04237845357a8936856fdb4feaa57963f117de46e",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00024.npz",
+      "sha256": "ce6ef7a60074fed6e46496d4ad4c98c3188cadac53fd63fc4d529688aa54021d",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00025.npz",
+      "sha256": "d37b066dc65d7936a672de029e812860e7e8b1852754b3f27700a6466d3be92c",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00026.npz",
+      "sha256": "d1cfba092d517986a0b01adea31aea236ec2fc0d57a82edf22e32396a4048be8",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00027.npz",
+      "sha256": "e1151889e9bb1c19977ed67f512141a1692d691dddbf2441a215d6234e430f32",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00028.npz",
+      "sha256": "27f0da7afc6974dc35e2e93b367c39623535cf205c1e80ff268609dc4f13c426",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00029.npz",
+      "sha256": "6cdfbacc7d82ff1995bd5d60a04f7abc298642851a6e8716851fc342758f1eb5",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00030.npz",
+      "sha256": "1b6912f5f766cb12d3377d605af8c67dfef771cf29315cf11e8da6ef21cc2f54",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00031.npz",
+      "sha256": "930fd98ab0fb90f5451939c4a9fa8cc90dd8e8f26978cfcf0cf0ae0941d5b02f",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00032.npz",
+      "sha256": "94f3c6c373f0fd8719aa69911e9a63deb46e7d50987fe1a1fa865f2fd1f01050",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00033.npz",
+      "sha256": "67bc5e44f4121852bdc4bf8ac9446e2a644acf9d7eeba12cbb3da65562ec9129",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00034.npz",
+      "sha256": "fd1c88073dc767a3b18fd0483e5ce579eab4b82d308f2ab70ba8cd42827da303",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00035.npz",
+      "sha256": "1fb46637d768fea0aa538fdbfecfc82997786ad0d9e08f99b5b529628d894bf3",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00036.npz",
+      "sha256": "123c75a4b124d548fa63fa75b6ef6e8d4247499d97e4c1206163f711bae73e6e",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00037.npz",
+      "sha256": "5e60f1714a14af0301dacc5dc2fd4ac550c40ba4e4f2f6cb193011f50068bf8e",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00038.npz",
+      "sha256": "a5bfae1f0e222cc3534548a70fc1d53ac236f6a310f27365380e5adac953fbef",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00039.npz",
+      "sha256": "6a317b894080c49d029e5a3f75622bea6506734c137d472c50a085d2b2f61377",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00040.npz",
+      "sha256": "ddb146ba75b30e84a9bcbcf52d1331b808fadc3a3506b9608b393b28f637ea27",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00041.npz",
+      "sha256": "eaf59ad86f3b3aeed8dde43521a38299e88faa6dc4af61c39d90f17dda362e1b",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00042.npz",
+      "sha256": "dff33d430430755d19a92120efc9dedbf4e47eaec4dca0de08b6cb2c67e7ed14",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00043.npz",
+      "sha256": "cf1bdc02a5a39ce5d894c6f805c308bc1154805dc93742406c55615d2237c282",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00044.npz",
+      "sha256": "8eb44109b5bfa59f5000ece17d3370285efebf9d302edf20f2eb00b7f82c2605",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00045.npz",
+      "sha256": "113fd39ae196ec8c6e3e0caf3f2f2702401246a7e1617d3f3dfb0caffa78aa7e",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00046.npz",
+      "sha256": "e64b511975f84ae351eb43f1b52957461305dea7f3bcd3b73e82d8729c986bf7",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00047.npz",
+      "sha256": "7740cb61ba29f19bde51a25bea9e3365eb0057214916715fa262662914f5f34b",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00048.npz",
+      "sha256": "5954859c165351be686dc5e4466873de5e6b6e8354ff93a82ec1664a2a8448ef",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00049.npz",
+      "sha256": "8b6ab0dfa1e81d5f5d1c76e55ba31d5c91b26e0b1bae4faadbf1b3a3399d40cd",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00050.npz",
+      "sha256": "f1593f766d0a6c86217778500c8016dce8f4649cbe49bf1423b1e0a6d6d31315",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00051.npz",
+      "sha256": "2c2bdebd037d42e3fd29b6c54f983485abb2c0903f79ca6112e1bc61cd15ae41",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00052.npz",
+      "sha256": "45142ee3e11f13703aceb747c825f23effcf227c17418697eed9d57529c39ecf",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00053.npz",
+      "sha256": "84533994f573cadc0528821e96d4bf4d191e1850b6e57173345160730d4704f3",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00054.npz",
+      "sha256": "f9b9f0cc5472741407bbde1214980908fea39bfc7dfb2bba2c7d096093f5116a",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00055.npz",
+      "sha256": "564115a916eea7c21a16dd6daddadb4e636c9c97b80070a754a48fb45835efab",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00056.npz",
+      "sha256": "821a6389f0272e488bdfecd82842f9bb36197c354c77f48a389d095ea217fbd5",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00057.npz",
+      "sha256": "5dbad47273831b8ace564d64b21ed50ba3e79b79475b74c70c4cc5592654107a",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00058.npz",
+      "sha256": "37b65cbd69e50cf8e79e3804a2a3ce95502072562e989f981f836ea0be6039ff",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00059.npz",
+      "sha256": "68371e3358da92fabac70daafcad4e9e0f19f3e093581ba27231e177b9e97419",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00060.npz",
+      "sha256": "0cb9f9070c52ca10171bc3d1a9b366c0f745647bccc58d5b1cffadaf0edc751c",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00061.npz",
+      "sha256": "9bf973b67f012cc1cb2885a753c9e2d9c83de44d58ede4479cd4ab3c95a037c7",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00062.npz",
+      "sha256": "89bcd512ea085eb77c571a8f6bb53a9961a16dc86f7c1f03422b10ecdb684fa7",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00063.npz",
+      "sha256": "2bdbfe3fbd72086bb241026147fec4e1afd3f81bb48a47482ba22ba0934692b4",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00064.npz",
+      "sha256": "3746007d54160b63f0f0464babe4eeb283434aa13cbf06c193958e90f3468c26",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00065.npz",
+      "sha256": "0c292f493ffd3958160d1ae118adf77a0d9af92f7a8b4258d2d586665f1bb77f",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00066.npz",
+      "sha256": "d0d0401aba05f8fe982b9894b35cc6f467d8118183e4fa0e239d036504233187",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00067.npz",
+      "sha256": "1e202617db7a42b18fd51a1bac02a0087bc318dea43e65d89d4f18d1060d0254",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00068.npz",
+      "sha256": "b1b2f958592bc5296b14626247f79ba99d31020a197a8d05c63c4f4fde9bfeca",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00069.npz",
+      "sha256": "4b83479a955d9539c14537e69e7d854718ce831e89d7da394d4e4e03c8077367",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00070.npz",
+      "sha256": "afef1d334a9be0caf78f6d84b76c70a4c92e3f40525b6209b1a4ecc2ab39d203",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00071.npz",
+      "sha256": "0595eb4376e51f5015bd9aaea4dd461f4199af6f7a11ab3de0a399d591e80be2",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00072.npz",
+      "sha256": "ed8c54325839d73bb55182d8343bcf259d328302f19c83e8302fa4742f271555",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00073.npz",
+      "sha256": "a8ddcf14445d76826388ebe58b7af412dca3b4e53a3e55d05135f40505d955ad",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00074.npz",
+      "sha256": "e08cc47eff0cb8adcee35e92b2c6008c4ac5241481de18311df5b5e97459b113",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00075.npz",
+      "sha256": "15588266cdafbb1dc39f6832d9ad9c08a6c89e85fc814825a21909734dd84409",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00076.npz",
+      "sha256": "e6f7c91b0c3b0508f9a0577a05b917a81010c19b973f88ebf9fefc5cd4e3ae5c",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00077.npz",
+      "sha256": "2a431adb858700e0ee94f84c3256b05b6d9d1e310e0763081d9e6fbb92dcf0f6",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00078.npz",
+      "sha256": "b1c09a08929b09958a0be7b629e5fd0025bdeac55e4fbe2d46727523d9c1c7f7",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00079.npz",
+      "sha256": "b153e823871dac78341cd88ec2542d56fe95919a8226af6753923750ee4b3984",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00080.npz",
+      "sha256": "c908c22905557e3bf9de109c0d325b46b39adf214bb4a2364bd1d5c043b73477",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00081.npz",
+      "sha256": "38caf8c6c8408327d4f9c8ce2bfe08e251d58ed89807e9366e89e76989ff8ec0",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00082.npz",
+      "sha256": "3270e8fdbe463d1dfadcfdc265d811231b9489cd154ac834adb0a28006d5ca26",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00083.npz",
+      "sha256": "3df824676893b2eb9772e3dd57fc3b8156ab98d95fd2e5736517c62e1fcc1dd0",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00084.npz",
+      "sha256": "506f72e5d2a0928a194c4c0b966fb290f31c6e2c84de3c00abc6839f12bde676",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00085.npz",
+      "sha256": "478434fff915b9bc7e3d5dc3d1481ee7c2a1991b717b697e0bc3abc984eb7a86",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00086.npz",
+      "sha256": "a668be20106c03465e0f012b4b76f9cfe2e50e2bd6c6d68047f65351e4f6fd03",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00087.npz",
+      "sha256": "352bd245f8281a1e5edb36f0422cd386c2a14d9aaf84bb3572d8ac321b74d43e",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00088.npz",
+      "sha256": "1df9298ab88f1797bb95d76e23e3b0553e195206b396284ab5586ae212697a96",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00089.npz",
+      "sha256": "0844b218542d96b871fff362b2e32c5e50c411ba6eef0088801ac213c67115e1",
+      "samples": 524288
+    },
+    {
+      "path": "trace-00090.npz",
+      "sha256": "dc756957d850b7af31d00c7466fbe9d966c1c50e868297d8cceb507a5dff0be8",
+      "samples": 183916
+    }
+  ],
+  "checkpoint_origin": {
+    "status": "author_release_verified",
+    "model": "holomotion-v1-5-0",
+    "sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "author_release_url": "https://github.com/HorizonRobotics/HoloMotion/tree/ecbbf2d3cc1ceac9776416778658489907a73565/benchmarks/motionchallenge",
+    "artifact_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+    "verification_scope": "Pinned official Hugging Face release; the complete local checkpoint SHA256 matches the publisher artifact. The unchanged author policy export supports native batched PyTorch inference.",
+    "runtime_weights_are_original_author_artifact": true,
+    "official_author_weights": true,
+    "original_files": [
+      {
+        "artifact_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+        "sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+        "bytes": 1624424805,
+        "local_complete_file_sha256_verified": true
+      }
+    ],
+    "conversion_chain": {
+      "original_format": "author-published PyTorch policy export",
+      "original_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+      "hook": "convert_weights:convert",
+      "local_batch_format": "original PyTorch policy export (policy.pt)",
+      "numerical_evidence": "validation/independent-inference-4096.json"
+    }
+  },
+  "result_sha256": "7eb95c32af054ab2f04b5bd33fed112a9d008f73adb91f82e957c9c528b9c5b4",
+  "clips": 129561,
+  "verification": {
+    "verification": "independent_cpu_trace_recomputation_passed",
+    "clips": 129561,
+    "verifier_sha256": "52e907acfd91465ea80c8e42bfc86e1f9449fd64dbf176e6e48502a970f00a6a",
+    "max_metric_abs_error": 3.111021952550974e-08,
+    "result_sha256": "7eb95c32af054ab2f04b5bd33fed112a9d008f73adb91f82e957c9c528b9c5b4",
+    "scope": "Trace consistency only; a separate clean rerun is still required"
+  },
+  "runtime_snapshot": {
+    "id": "holomotion-1.5",
+    "history": 8,
+    "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+    "control_period_s": 0.02,
+    "reference_offsets_s": [
+      0.0,
+      0.02,
+      0.12,
+      0.22,
+      0.32
+    ],
+    "tensor_entrypoint": "tensor_adapter:HoloMotionPolicy",
+    "tensor_conversion": "convert_weights:convert",
+    "weights": "checkpoint_final.policy.pt",
+    "weights_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "weights_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+    "inference_config": "policy.json",
+    "inference_config_sha256": "3157ffc72406cb55c157cd3ef1756a5aa4bc527ea1f587e38f723d04f4043307",
+    "observation_contract": {
+      "admission_sha256": "a0a71c976581a9daa3b406e662b5dd2cded64e1e6660144bc4a7336b8d54f52b"
+    },
+    "tensor_assets_sha256": {
+      "tensor_adapter.py": "499dc9715cdb1972e0a3d72e4c958d29c78004b9893d6cfaeed147a9d920b33e",
+      "convert_weights.py": "b63fda73b78cf92d9b6b3a8f1a2ae275e776b7bac5c2fe185d115914a5ac5e6c"
+    }
+  },
+  "inference_admission": {
+    "status": "inference_verified",
+    "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+    "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "actual_global_position": false,
+    "actual_linear_velocity": false,
+    "observation_sources": [
+      "joint_position",
+      "joint_velocity",
+      "root_orientation",
+      "root_angular_velocity",
+      "previous_actions",
+      "root_joint_motion_reference"
+    ],
+    "evidence": [
+      {
+        "path": "validate_inference.py",
+        "sha256": "e91c4dc0627180b7113c84703ce83092dabe30e63624e093c0c989755378b61a"
+      },
+      {
+        "path": "validation/full-batch-4096.json",
+        "sha256": "a423c2e6fbcf8666974beb3ad6e0050bd24e3ebf46c30687936f361cb3a10029"
+      }
+    ]
+  },
+  "inference_admission_sha256": "a0a71c976581a9daa3b406e662b5dd2cded64e1e6660144bc4a7336b8d54f52b",
+  "evaluation_core_revision": "e4b5c723dcc96be7ede18eb1277ef6ec447e2df0",
+  "author_source_manifest": {
+    "repository": "https://github.com/HorizonRobotics/HoloMotion",
+    "commit": "ecbbf2d3cc1ceac9776416778658489907a73565",
+    "files_sha256": {
+      "LICENSE": "e0a8d3638735b49a3d6b937f4923926b74b0770c07227afee395a701da67dec8",
+      "README.md": "993096e00a62da4042010258dff2a2398c02e8eac6df3e391b270a67105216e4",
+      "holomotion/scripts/evaluation/benchmark_checkpoint.py": "cb888ac583624931831dba9bd13feccfe07f3286cc648313bf3ad368aba162f5",
+      "holomotion/scripts/evaluation/supermimic_benchmark_policy.py": "286d6411f82ec4f42dd8914573bd5748c173edebbf56d1a04f2ec3f54877cc12",
+      "holomotion/src/algo/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/algo/supermimic/LICENSE.vibed": "e2cae9ced357038c7a3ae8b580d9afa6fea8e96c2cb1d703dadde48973d620ab",
+      "holomotion/src/algo/supermimic/__init__.py": "2d6d06ef7a474898cad5812082b33a39fdc53b7581cd28b67c68b2f91711dede",
+      "holomotion/src/algo/supermimic/networks.py": "2a12359390a72bda4999a61aa6561d7286b6bbbcc264ba220e45ec02c331938d",
+      "holomotion/src/algo/supermimic/reference_group_loading.py": "92ea674b86c5ba0195879ec9fc046550d13615a093196022c66dc1c461ce0ec8",
+      "holomotion/src/algo/supermimic/reference_router.py": "136aca3a06c062bc544cbce8ab2fd505a6225632d140b73159c80c393ec52ff3",
+      "holomotion/src/algo/supermimic/stage2_entmax.py": "a22f7a0f4e6ddcc22c68cbc8cef27d85a3fa2436726f8f51259198dcf62eca6c",
+      "holomotion/src/algo/supermimic/stage3.py": "bb81c74022be09efd37939b1a043bfec1906bc4533afd6d87ac12b0f7d2a92a0",
+      "holomotion/src/algo/supermimic/transformer.py": "91cb411a2e44a6c5ffa19d3e0d88a0431174e95477dc02aa98df14ab5802b2ce",
+      "holomotion/src/algo/supermimic/upstream.json": "d0871d4f5e2fd550c725fbf6d6d0896f23a39dd548664a406cc4c36efbbcf286",
+      "holomotion/src/env/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/env/reference_tracking/LICENSE.vibed": "e2cae9ced357038c7a3ae8b580d9afa6fea8e96c2cb1d703dadde48973d620ab",
+      "holomotion/src/env/reference_tracking/__init__.py": "3af95261a768ff82591d5bdaefb58abbbe82605966f9333669b184a014f37af0",
+      "holomotion/src/env/reference_tracking/heft_recipe.py": "2fa4e14502cbf5c9582f84fbeddba66d8a556f9d464ac58e2faa1354adc72459",
+      "holomotion/src/env/reference_tracking/humanoid_gpt_paper.py": "e371ae61a977fdbc24cd8bc976d64f26e2e2a732117364e096dfea81545e7c99",
+      "holomotion/src/env/reference_tracking/kinematics.py": "f57e8145451a2da0539cb8409aeac38a1b4440e41828380b85addfec3f9b52a1",
+      "holomotion/src/env/reference_tracking/mdp.py": "0be067dff5cf471fd1bc43c810b94b4f8c6fea076464af1db52c9c9a04e351b1",
+      "holomotion/src/env/reference_tracking/moe_observation.py": "ca09fd9819021e9cc9e070de908d6939dc720fe00be58b5ea57df8e05485620c",
+      "holomotion/src/env/reference_tracking/motion.py": "d89be60cb779019a027f6483da60dedd8706d39d1186bd5458e854c70c8816ee",
+      "holomotion/src/env/reference_tracking/release_objective.py": "11efb66ebba483fb1f77d2a7059f1ff5aafa960afa4767e221369585c9fa9849",
+      "holomotion/src/env/reference_tracking/representation_observation.py": "c2b85cad739b82f5205632c9f50abdf6c5f67176b0e477a37f0d501d037a9f75",
+      "holomotion/src/env/reference_tracking/robot.py": "6aa9d362bcdc0d86f46e24eaacaff57144cb8efba291046321fc002ed21baec2",
+      "holomotion/src/env/reference_tracking/rotations.py": "c172c609567cc19723468b0abffc83597269490ce6382df987321286afc80e67",
+      "holomotion/src/env/reference_tracking/scalebfm_repo.py": "442b6a3888cbcaf7ce56db6bd4289ce4b2016d3cee6ac429bb2a3b69aa3e7137",
+      "holomotion/src/env/reference_tracking/sonic_release.py": "06bcae4ada2ad12d121a3a6739a02d9bd4f4d98680f8af1771b58f437fd40c6c",
+      "holomotion/src/env/reference_tracking/supermimic_official.py": "81c64a48895290e285200bc9177c0bf66ab8f277e899c6ffaac3206c4b6b95b8",
+      "holomotion/src/env/reference_tracking/teleopit.py": "507e618ba907352b6bc545972c7fdd5b271f65a445da09784e5e4b1622f258ff",
+      "holomotion/src/modules/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/modules/network_modules.py": "d05a04690120afd1097c30ed078a9494c42e347047285c613079f33f288a502e",
+      "holomotion/src/motion_tracking/__init__.py": "ab2ad040af49acdbc0a83433b3b3004b96ccb9ecb136f33ed0ef4e343d6bd272",
+      "holomotion/src/motion_tracking/reference_observation.py": "48e5c23715ef79f90c70a9cd566ce1380f735ac1a13bccbc476a544e7af41343",
+      "holomotion/src/training/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/training/background_io.py": "f0ec857373abe77b9bfc0fe26d0dea1db6cbdb55fd322fdad31cfe7bc3c2b3c5",
+      "holomotion/src/training/h5_dataloader.py": "c4b6586337cb10d6d8bcf0865114dd0b98beba558a51f8afde32b0c5f1669436",
+      "holomotion/src/training/h5_manifest.py": "ef90f17dd41f736c7c899cae21323445a8674f48ad6446eafc5b20e7fd7c4f53",
+      "holomotion/src/training/reference_fk.py": "18cb309ecaa7b37c5b3359fc38ea24bd8a6b25a1560ac1208f0a8da354b7ce82",
+      "holomotion/src/training/source_adaptive_sampling.py": "143134ac39c8b2ab7f9a7c610615900aa0c98bf6a30490fe8230dd1cb4b72ccc",
+      "holomotion/src/utils/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/utils/torch_utils.py": "0754b20b634681e3aa1237429234e6ca7a9167ebbbbc40f944af98e998368b28",
+      "pyproject.toml": "a92883067747119a8e3bf357f38a20710e17261fc6eaee4eddd452d7d1149468"
+    }
+  },
+  "independent_inference": {
+    "status": "passed",
+    "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "environments": 4096,
+    "consecutive_steps": 5,
+    "reset_slots": 586,
+    "observation_max_abs_error": 0.0,
+    "command_max_abs_error": 0.0,
+    "device": "NVIDIA A100-SXM4-80GB",
+    "torch": "2.14.1+cu130",
+    "elapsed_s": 56.75508697703481,
+    "max_memory_allocated_bytes": 16647940608,
+    "max_memory_reserved_bytes": 20891828224,
+    "code_commit": "ecbbf2d3cc1ceac9776416778658489907a73565",
+    "core_commit": "e4b5c723dcc96be7ede18eb1277ef6ec447e2df0",
+    "versions": {
+      "torch": "2.14.1",
+      "numpy": "2.4.4",
+      "mujoco": "3.11.0",
+      "mujoco-warp": "3.11.0",
+      "warp-lang": "1.18.0"
+    },
+    "loaded_policy_source_sha256": {
+      "holomotion/scripts/evaluation/benchmark_checkpoint.py": "cb888ac583624931831dba9bd13feccfe07f3286cc648313bf3ad368aba162f5",
+      "holomotion/scripts/evaluation/supermimic_benchmark_policy.py": "286d6411f82ec4f42dd8914573bd5748c173edebbf56d1a04f2ec3f54877cc12",
+      "holomotion/src/algo/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/algo/supermimic/__init__.py": "2d6d06ef7a474898cad5812082b33a39fdc53b7581cd28b67c68b2f91711dede",
+      "holomotion/src/algo/supermimic/networks.py": "2a12359390a72bda4999a61aa6561d7286b6bbbcc264ba220e45ec02c331938d",
+      "holomotion/src/algo/supermimic/reference_router.py": "136aca3a06c062bc544cbce8ab2fd505a6225632d140b73159c80c393ec52ff3",
+      "holomotion/src/algo/supermimic/stage2_entmax.py": "a22f7a0f4e6ddcc22c68cbc8cef27d85a3fa2436726f8f51259198dcf62eca6c",
+      "holomotion/src/algo/supermimic/stage3.py": "bb81c74022be09efd37939b1a043bfec1906bc4533afd6d87ac12b0f7d2a92a0",
+      "holomotion/src/algo/supermimic/transformer.py": "91cb411a2e44a6c5ffa19d3e0d88a0431174e95477dc02aa98df14ab5802b2ce",
+      "holomotion/src/env/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/env/reference_tracking/__init__.py": "3af95261a768ff82591d5bdaefb58abbbe82605966f9333669b184a014f37af0",
+      "holomotion/src/env/reference_tracking/heft_recipe.py": "2fa4e14502cbf5c9582f84fbeddba66d8a556f9d464ac58e2faa1354adc72459",
+      "holomotion/src/env/reference_tracking/humanoid_gpt_paper.py": "e371ae61a977fdbc24cd8bc976d64f26e2e2a732117364e096dfea81545e7c99",
+      "holomotion/src/env/reference_tracking/kinematics.py": "f57e8145451a2da0539cb8409aeac38a1b4440e41828380b85addfec3f9b52a1",
+      "holomotion/src/env/reference_tracking/mdp.py": "0be067dff5cf471fd1bc43c810b94b4f8c6fea076464af1db52c9c9a04e351b1",
+      "holomotion/src/env/reference_tracking/motion.py": "d89be60cb779019a027f6483da60dedd8706d39d1186bd5458e854c70c8816ee",
+      "holomotion/src/env/reference_tracking/release_objective.py": "11efb66ebba483fb1f77d2a7059f1ff5aafa960afa4767e221369585c9fa9849",
+      "holomotion/src/env/reference_tracking/representation_observation.py": "c2b85cad739b82f5205632c9f50abdf6c5f67176b0e477a37f0d501d037a9f75",
+      "holomotion/src/env/reference_tracking/robot.py": "6aa9d362bcdc0d86f46e24eaacaff57144cb8efba291046321fc002ed21baec2",
+      "holomotion/src/env/reference_tracking/rotations.py": "c172c609567cc19723468b0abffc83597269490ce6382df987321286afc80e67",
+      "holomotion/src/env/reference_tracking/scalebfm_repo.py": "442b6a3888cbcaf7ce56db6bd4289ce4b2016d3cee6ac429bb2a3b69aa3e7137",
+      "holomotion/src/env/reference_tracking/sonic_release.py": "06bcae4ada2ad12d121a3a6739a02d9bd4f4d98680f8af1771b58f437fd40c6c",
+      "holomotion/src/env/reference_tracking/teleopit.py": "507e618ba907352b6bc545972c7fdd5b271f65a445da09784e5e4b1622f258ff",
+      "holomotion/src/modules/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/modules/network_modules.py": "d05a04690120afd1097c30ed078a9494c42e347047285c613079f33f288a502e"
+    }
+  },
+  "package_inference": {
+    "status": "passed",
+    "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "environments": 4096,
+    "consecutive_steps": 5,
+    "reset_slots": 586,
+    "observation_max_abs_error": 0.0,
+    "command_max_abs_error": 0.0,
+    "device": "NVIDIA A100-SXM4-80GB",
+    "torch": "2.14.1+cu130",
+    "loaded_policy_source_sha256": {
+      "holomotion/scripts/evaluation/benchmark_checkpoint.py": "cb888ac583624931831dba9bd13feccfe07f3286cc648313bf3ad368aba162f5",
+      "holomotion/src/env/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/env/reference_tracking/__init__.py": "3af95261a768ff82591d5bdaefb58abbbe82605966f9333669b184a014f37af0",
+      "holomotion/src/env/reference_tracking/robot.py": "6aa9d362bcdc0d86f46e24eaacaff57144cb8efba291046321fc002ed21baec2",
+      "holomotion/src/env/reference_tracking/rotations.py": "c172c609567cc19723468b0abffc83597269490ce6382df987321286afc80e67",
+      "holomotion/scripts/evaluation/supermimic_benchmark_policy.py": "286d6411f82ec4f42dd8914573bd5748c173edebbf56d1a04f2ec3f54877cc12",
+      "holomotion/src/algo/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/algo/supermimic/__init__.py": "2d6d06ef7a474898cad5812082b33a39fdc53b7581cd28b67c68b2f91711dede",
+      "holomotion/src/env/reference_tracking/heft_recipe.py": "2fa4e14502cbf5c9582f84fbeddba66d8a556f9d464ac58e2faa1354adc72459",
+      "holomotion/src/env/reference_tracking/humanoid_gpt_paper.py": "e371ae61a977fdbc24cd8bc976d64f26e2e2a732117364e096dfea81545e7c99",
+      "holomotion/src/env/reference_tracking/scalebfm_repo.py": "442b6a3888cbcaf7ce56db6bd4289ce4b2016d3cee6ac429bb2a3b69aa3e7137",
+      "holomotion/src/env/reference_tracking/sonic_release.py": "06bcae4ada2ad12d121a3a6739a02d9bd4f4d98680f8af1771b58f437fd40c6c",
+      "holomotion/src/env/reference_tracking/teleopit.py": "507e618ba907352b6bc545972c7fdd5b271f65a445da09784e5e4b1622f258ff",
+      "holomotion/src/env/reference_tracking/release_objective.py": "11efb66ebba483fb1f77d2a7059f1ff5aafa960afa4767e221369585c9fa9849",
+      "holomotion/src/env/reference_tracking/kinematics.py": "f57e8145451a2da0539cb8409aeac38a1b4440e41828380b85addfec3f9b52a1",
+      "holomotion/src/env/reference_tracking/motion.py": "d89be60cb779019a027f6483da60dedd8706d39d1186bd5458e854c70c8816ee",
+      "holomotion/src/env/reference_tracking/mdp.py": "0be067dff5cf471fd1bc43c810b94b4f8c6fea076464af1db52c9c9a04e351b1",
+      "holomotion/src/algo/supermimic/networks.py": "2a12359390a72bda4999a61aa6561d7286b6bbbcc264ba220e45ec02c331938d",
+      "holomotion/src/env/reference_tracking/representation_observation.py": "c2b85cad739b82f5205632c9f50abdf6c5f67176b0e477a37f0d501d037a9f75",
+      "holomotion/src/algo/supermimic/reference_router.py": "136aca3a06c062bc544cbce8ab2fd505a6225632d140b73159c80c393ec52ff3",
+      "holomotion/src/modules/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/modules/network_modules.py": "d05a04690120afd1097c30ed078a9494c42e347047285c613079f33f288a502e",
+      "holomotion/src/algo/supermimic/transformer.py": "91cb411a2e44a6c5ffa19d3e0d88a0431174e95477dc02aa98df14ab5802b2ce",
+      "holomotion/src/algo/supermimic/stage2_entmax.py": "a22f7a0f4e6ddcc22c68cbc8cef27d85a3fa2436726f8f51259198dcf62eca6c",
+      "holomotion/src/algo/supermimic/stage3.py": "bb81c74022be09efd37939b1a043bfec1906bc4533afd6d87ac12b0f7d2a92a0"
+    },
+    "source_check": {
+      "status": "passed",
+      "source_commit": "ecbbf2d3cc1ceac9776416778658489907a73565",
+      "files": 44
+    },
+    "versions": {
+      "mujoco": "3.11.0",
+      "mujoco-warp": "3.11.0",
+      "warp-lang": "1.18.0",
+      "torch": "2.14.1"
+    },
+    "native_source_manifest_sha256": "b894218c3bf7235cda5c535b0a1fce5951a7918cd0f03df2b3a9cec8f1af6198",
+    "elapsed_s": 28.40427029877901,
+    "max_memory_allocated_bytes": 16647940608,
+    "physical_gpu": 2,
+    "scope": "Independent package in a fresh environment; source closure matches the full evaluated pipeline."
+  },
+  "author_comparison": {
+    "issue": "https://github.com/MotionChallenge-Project/MotionChallenge-Core/issues/1",
+    "author_result_sha256": "a2439e2a81c4cc099e265b59f916cc7c0486ba072f911b7b2a511ec260d075cc",
+    "rerun_result_sha256": "7eb95c32af054ab2f04b5bd33fed112a9d008f73adb91f82e957c9c528b9c5b4",
+    "success": {
+      "author": 128553,
+      "rerun": 128559,
+      "changed_classifications": [
+        {
+          "name": "g1/csv/220720/kneeling_loop_003__A032_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 3.3000000000000003,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/220720/kneeling_start_004__A032_M.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 5.58
+        },
+        {
+          "name": "g1/csv/220720/mohak_loop_001__A030.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 17.18,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/220727/kneeling_loop_003__A040_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 10.98,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/220727/kneeling_start_001__A039.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 10.4
+        },
+        {
+          "name": "g1/csv/221011/kneeling_loop_004__A052_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 6.04,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/221116/kneeling_loop_102__A064_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 7.7,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/221116/kneeling_loop_103__A062.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 5.76,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/221116/kneeling_loop_103__A063_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 9.1,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/230103/reaching_down_R_004__A098.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 4.54
+        },
+        {
+          "name": "g1/csv/230118/mohak_turn_360_001__A122.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 5.38
+        },
+        {
+          "name": "g1/csv/230201/jog_avoid_bump_spin_270_R_006__A167_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 4.66,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/230306/kneeling_loop_003__A245_M.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 5.34
+        },
+        {
+          "name": "g1/csv/230509/inchworm_001__A362_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 7.5200000000000005,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/230509/warm_up_legs_R_002__A360.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 12.36
+        },
+        {
+          "name": "g1/csv/230509/warm_up_legs_R_002__A361_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 6.1000000000000005,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/230509/warm_up_legs_R_003__A362.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 10.6
+        },
+        {
+          "name": "g1/csv/230516/reach_jump_R_002__A369_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 1.4000000000000001,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/230713/crossed_legs_R_001__A428_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 8.96,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/230713/dozing_cross_legged_R_001__A431_M.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 14.88,
+          "rerun_failure_time_s": null
+        },
+        {
+          "name": "g1/csv/230906/high_jump_R_001__A448_M.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 1.32
+        },
+        {
+          "name": "g1/csv/231005/smoke_jog_ff_270_start_R_001__A460.csv",
+          "author_success": false,
+          "rerun_success": true,
+          "author_failure_time_s": 4.8,
+          "rerun_failure_time_s": null
+        }
+      ]
+    },
+    "completion": {
+      "author": 0.995202168597838,
+      "rerun": 0.9952105187147516
+    },
+    "metrics": {
+      "full.mpkpe_world_m": {
+        "unit": "mm",
+        "author": 76.65543750374844,
+        "rerun": 76.6599727221363,
+        "delta": 0.0045352183878633046
+      },
+      "full.mpkpe_xy_aligned_m": {
+        "unit": "mm",
+        "author": 17.65869342230324,
+        "rerun": 17.66021047754928,
+        "delta": 0.0015170552460398723
+      },
+      "full.mpkpe_xy_yaw_aligned_m": {
+        "unit": "mm",
+        "author": 16.808974839262405,
+        "rerun": 16.807792043378594,
+        "delta": -0.0011827958838091235
+      },
+      "full.joint_mae_rad": {
+        "unit": "rad",
+        "author": 0.047138703702547385,
+        "rerun": 0.04714005018727087,
+        "delta": 1.3464847234828659e-06
+      },
+      "full.anchor_height_error_m": {
+        "unit": "native",
+        "author": 0.007795043903748675,
+        "rerun": 0.007794474884998246,
+        "delta": -5.69018750428904e-07
+      },
+      "full.anchor_gravity_z_error": {
+        "unit": "native",
+        "author": 0.0046267855054711515,
+        "rerun": 0.004621496908883683,
+        "delta": -5.288596587468657e-06
+      },
+      "prefix.mpkpe_world_m": {
+        "unit": "mm",
+        "author": 75.36133994721123,
+        "rerun": 75.38248426993586,
+        "delta": 0.02114432272462552
+      },
+      "prefix.mpkpe_xy_aligned_m": {
+        "unit": "mm",
+        "author": 17.54735446000852,
+        "rerun": 17.548931497205967,
+        "delta": 0.0015770371974456465
+      },
+      "prefix.mpkpe_xy_yaw_aligned_m": {
+        "unit": "mm",
+        "author": 16.71199588437775,
+        "rerun": 16.71166420633756,
+        "delta": -0.000331678040189215
+      },
+      "prefix.joint_mae_rad": {
+        "unit": "rad",
+        "author": 0.04707647669894576,
+        "rerun": 0.04707774739372173,
+        "delta": 1.2706947759705267e-06
+      },
+      "prefix.anchor_height_error_m": {
+        "unit": "native",
+        "author": 0.007738696120650348,
+        "rerun": 0.0077391783041810295,
+        "delta": 4.821835306815375e-07
+      },
+      "prefix.anchor_gravity_z_error": {
+        "unit": "native",
+        "author": 0.004454498964521046,
+        "rerun": 0.004455017207081476,
+        "delta": 5.182425604297741e-07
+      }
+    }
+  }
+}

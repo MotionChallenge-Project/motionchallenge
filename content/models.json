@@ -3749,5 +3749,112 @@
     "checkpoint_origin": {
       "status": "source_verification_pending"
     }
+  },
+  "holomotion-v1-5-0": {
+    "organization": "Horizon Robotics",
+    "organization_source": "https://github.com/HorizonRobotics/HoloMotion",
+    "version": "v1.5.0",
+    "version_kind": "author checkpoint",
+    "family": "holomotion",
+    "display_name": "HoloMotion-1.5",
+    "controller_type": {
+      "id": "moe",
+      "label": "MoE",
+      "description": "Reference-routed Transformer with 1,024 experts and hard Top-2 routing.",
+      "source": "https://github.com/HorizonRobotics/HoloMotion/blob/ecbbf2d3cc1ceac9776416778658489907a73565/benchmarks/motionchallenge/policy.json"
+    },
+    "icon": "/assets/model-icons/horizon.jpg",
+    "icon_label": "Horizon Robotics",
+    "icon_source": "https://github.com/HorizonRobotics",
+    "project_url": "https://horizonrobotics.github.io/robot_lab/holomotion/",
+    "adapter_repository": "https://github.com/MotionChallenge-Project/MotionChallenge-holomotion-v1-5-0",
+    "author_source": "https://github.com/HorizonRobotics/HoloMotion/tree/ecbbf2d3cc1ceac9776416778658489907a73565",
+    "description": "Released HoloMotion-1.5 policy with native batched PyTorch inference and an eight-step recurrent history.",
+    "training_data": {
+      "description": "The authors report training-data overlap with both LAFAN1 and BONES-SEED. These results measure tracking on the shared benchmark suites.",
+      "source": "https://github.com/HorizonRobotics/HoloMotion/blob/ecbbf2d3cc1ceac9776416778658489907a73565/benchmarks/motionchallenge/README.md"
+    },
+    "submission_url": "https://github.com/MotionChallenge-Project/MotionChallenge-Core/issues/1",
+    "runtime": {
+      "id": "holomotion-1.5",
+      "history": 8,
+      "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+      "control_period_s": 0.02,
+      "reference_offsets_s": [
+        0.0,
+        0.02,
+        0.12,
+        0.22,
+        0.32
+      ],
+      "tensor_entrypoint": "tensor_adapter:HoloMotionPolicy",
+      "tensor_conversion": "convert_weights:convert",
+      "weights": "checkpoint_final.policy.pt",
+      "weights_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+      "weights_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+      "inference_config": "policy.json",
+      "inference_config_sha256": "3157ffc72406cb55c157cd3ef1756a5aa4bc527ea1f587e38f723d04f4043307",
+      "observation_contract": {
+        "admission_sha256": "a0a71c976581a9daa3b406e662b5dd2cded64e1e6660144bc4a7336b8d54f52b"
+      },
+      "tensor_assets_sha256": {
+        "tensor_adapter.py": "499dc9715cdb1972e0a3d72e4c958d29c78004b9893d6cfaeed147a9d920b33e",
+        "convert_weights.py": "b63fda73b78cf92d9b6b3a8f1a2ae275e776b7bac5c2fe185d115914a5ac5e6c"
+      }
+    },
+    "admission": {
+      "status": "inference_verified",
+      "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+      "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+      "actual_global_position": false,
+      "actual_linear_velocity": false,
+      "observation_sources": [
+        "joint_position",
+        "joint_velocity",
+        "root_orientation",
+        "root_angular_velocity",
+        "previous_actions",
+        "root_joint_motion_reference"
+      ],
+      "evidence": [
+        {
+          "path": "validate_inference.py",
+          "sha256": "e91c4dc0627180b7113c84703ce83092dabe30e63624e093c0c989755378b61a"
+        },
+        {
+          "path": "validation/full-batch-4096.json",
+          "sha256": "a423c2e6fbcf8666974beb3ad6e0050bd24e3ebf46c30687936f361cb3a10029"
+        }
+      ]
+    },
+    "checkpoint_origin": {
+      "status": "author_release_verified",
+      "model": "holomotion-v1-5-0",
+      "sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+      "author_release_url": "https://github.com/HorizonRobotics/HoloMotion/tree/ecbbf2d3cc1ceac9776416778658489907a73565/benchmarks/motionchallenge",
+      "artifact_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+      "verification_scope": "Pinned official Hugging Face release; the complete local checkpoint SHA256 matches the publisher artifact. The unchanged author policy export supports native batched PyTorch inference.",
+      "runtime_weights_are_original_author_artifact": true,
+      "official_author_weights": true,
+      "original_files": [
+        {
+          "artifact_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+          "sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+          "bytes": 1624424805,
+          "local_complete_file_sha256_verified": true
+        }
+      ],
+      "conversion_chain": {
+        "original_format": "author-published PyTorch policy export",
+        "original_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+        "hook": "convert_weights:convert",
+        "local_batch_format": "original PyTorch policy export (policy.pt)",
+        "numerical_evidence": "validation/independent-inference-4096.json"
+      }
+    },
+    "evaluation_source_sha256": {
+      "tensor_adapter.py": "499dc9715cdb1972e0a3d72e4c958d29c78004b9893d6cfaeed147a9d920b33e"
+    },
+    "evaluation_core_revision": "e4b5c723dcc96be7ede18eb1277ef6ec447e2df0"
   }
 }

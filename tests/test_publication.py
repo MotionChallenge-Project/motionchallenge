@@ -66,4 +66,33 @@ class PublicationTests(unittest.TestCase):
    (root/'policy/helpers.py').write_text('scale = 1\n')
    (root/'validate.py').write_text('pass\n')
    self.assertEqual(set(run_compatibility.model_sources(root,'tensor_adapter:Policy')),{'tensor_adapter.py','policy/__init__.py','policy/network.py','policy/helpers.py'})
+ def test_unknown_evaluator_revision_rejected(self):
+  models=copy.deepcopy(self.models)
+  models[self.rows[0]['model']]['evaluation_core_revision']='0'*40
+  with self.assertRaisesRegex(ValueError,'Unknown evaluator revision'):self.check(models=models)
+ def test_submission_uses_independent_scores(self):
+  expected={'lafan':(40,29,11,25.891593430964488),'seed':(129561,128559,1002,17.66021047754928)}
+  rows=[r for r in self.rows if r['model']=='holomotion-v1-5-0']
+  self.assertEqual(len(rows),2)
+  for row in rows:
+   total,passed,failed,xy=expected[row['benchmark_id']]
+   self.assertEqual((row['total'],row['passed'],row['failed']),(total,passed,failed))
+   self.assertAlmostEqual(row['full_mpkpe_xy_aligned_m']*1000,xy,places=10)
+   evidence=json.loads((self.content/'evidence'/row['evidence_file']).read_text())
+   self.assertEqual(evidence['author_comparison']['rerun_result_sha256'],evidence['result_sha256'])
+ def test_submission_wrong_source_revision_rejected(self):
+  models=copy.deepcopy(self.models)
+  models['holomotion-v1-5-0'].pop('evaluation_core_revision')
+  with self.assertRaisesRegex(ValueError,'Evaluator source mismatch'):self.check(models=models)
+ def test_submission_source_tampering_rejected(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   content=Path(tmp)/'content';shutil.copytree(self.content,content)
+   rows=copy.deepcopy(self.rows)
+   row=next(r for r in rows if r['model']=='holomotion-v1-5-0')
+   path=content/'evidence'/row['evidence_file'];evidence=json.loads(path.read_text())
+   name=next(iter(evidence['package_inference']['loaded_policy_source_sha256']))
+   evidence['package_inference']['loaded_policy_source_sha256'][name]='0'*64
+   path.write_text(json.dumps(evidence));row['evidence_sha256']=publication_checks.digest(path)
+   with self.assertRaisesRegex(ValueError,'Author inference source mismatch'):
+    publication_checks.validate(content,rows,self.models,self.tracks)
 if __name__=='__main__':unittest.main()

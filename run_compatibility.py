@@ -66,7 +66,14 @@ def execution_fields(runtime):
 def validate_run(result, runtime, model, core_manifest):
     if execution_fields(runtime) != execution_fields(model['runtime']):
         raise ValueError('Runtime execution fields mismatch')
-    expected = core_manifest['source_sha256']
+    revision = model.get('evaluation_core_revision')
+    if revision:
+        pinned = core_manifest.get('revisions', {}).get(revision)
+        if not pinned:
+            raise ValueError('Unknown evaluator revision: ' + revision)
+        expected = pinned['source_sha256']
+    else:
+        expected = core_manifest['source_sha256']
     if not expected:
         raise ValueError('Missing evaluator source manifest')
     recorded = {k: v for k, v in result['source_sha256'].items()

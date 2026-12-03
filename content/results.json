@@ -77,7 +77,7 @@
     {
       "model": "bfm-zero",
       "label": "BFM-Zero",
-      "version": "Author release · 62b4206",
+      "version": "Author release \u00b7 62b4206",
       "organization": "CMU / Meta",
       "controller_type": {
         "id": "fb",
@@ -115,7 +115,7 @@
     {
       "model": "bfm-zero",
       "label": "BFM-Zero",
-      "version": "Author release · 62b4206",
+      "version": "Author release \u00b7 62b4206",
       "organization": "CMU / Meta",
       "controller_type": {
         "id": "fb",
@@ -153,7 +153,7 @@
     {
       "model": "grit",
       "label": "GRIT 99k",
-      "version": "99k · 39d573e9",
+      "version": "99k \u00b7 39d573e9",
       "organization": "GRIT Team",
       "controller_type": {
         "id": "dense",
@@ -191,7 +191,7 @@
     {
       "model": "grit",
       "label": "GRIT 99k",
-      "version": "99k · 39d573e9",
+      "version": "99k \u00b7 39d573e9",
       "organization": "GRIT Team",
       "controller_type": {
         "id": "dense",
@@ -305,7 +305,7 @@
     {
       "model": "holomotion",
       "label": "HoloMotion v1.4.0",
-      "version": "v1.4.0 · 14k",
+      "version": "v1.4.0 \u00b7 14k",
       "organization": "Horizon Robotics",
       "controller_type": {
         "id": "moe",
@@ -343,7 +343,7 @@
     {
       "model": "holomotion",
       "label": "HoloMotion v1.4.0",
-      "version": "v1.4.0 · 14k",
+      "version": "v1.4.0 \u00b7 14k",
       "organization": "Horizon Robotics",
       "controller_type": {
         "id": "moe",
@@ -685,7 +685,7 @@
     {
       "model": "humanoid-gpt-transformer-216",
       "label": "Humanoid-GPT Transformer 216",
-      "version": "Transformer 216 · 82313c76",
+      "version": "Transformer 216 \u00b7 82313c76",
       "organization": "Galbot / Tsinghua & collaborators",
       "controller_type": {
         "id": "dense",
@@ -723,7 +723,7 @@
     {
       "model": "humanoid-gpt-transformer-216",
       "label": "Humanoid-GPT Transformer 216",
-      "version": "Transformer 216 · 82313c76",
+      "version": "Transformer 216 \u00b7 82313c76",
       "organization": "Galbot / Tsinghua & collaborators",
       "controller_type": {
         "id": "dense",
@@ -837,7 +837,7 @@
     {
       "model": "mosaic",
       "label": "MOSAIC GMT",
-      "version": "GMT · d6e12412",
+      "version": "GMT \u00b7 d6e12412",
       "organization": "BAAI / TUM / Tsinghua & collaborators",
       "controller_type": {
         "id": "dense",
@@ -875,7 +875,7 @@
     {
       "model": "mosaic",
       "label": "MOSAIC GMT",
-      "version": "GMT · d6e12412",
+      "version": "GMT \u00b7 d6e12412",
       "organization": "BAAI / TUM / Tsinghua & collaborators",
       "controller_type": {
         "id": "dense",
@@ -913,7 +913,7 @@
     {
       "model": "omnixtreme",
       "label": "OmniXtreme",
-      "version": "Author release · 6f2716d",
+      "version": "Author release \u00b7 6f2716d",
       "organization": "BIGAI / Unitree & collaborators",
       "controller_type": {
         "id": "flow",
@@ -951,7 +951,7 @@
     {
       "model": "omnixtreme",
       "label": "OmniXtreme",
-      "version": "Author release · 6f2716d",
+      "version": "Author release \u00b7 6f2716d",
       "organization": "BIGAI / Unitree & collaborators",
       "controller_type": {
         "id": "flow",
@@ -1141,7 +1141,7 @@
     {
       "model": "scalebfm-m",
       "label": "ScaleBFM M",
-      "version": "M · model22200",
+      "version": "M \u00b7 model22200",
       "organization": "Shanghai AI Lab & collaborators",
       "controller_type": {
         "id": "dense",
@@ -1179,7 +1179,7 @@
     {
       "model": "scalebfm-m",
       "label": "ScaleBFM M",
-      "version": "M · model22200",
+      "version": "M \u00b7 model22200",
       "organization": "Shanghai AI Lab & collaborators",
       "controller_type": {
         "id": "dense",
@@ -1217,7 +1217,7 @@
     {
       "model": "sonic-low-latency",
       "label": "SONIC Low-Latency",
-      "version": "Low-Latency · 2026-06-16",
+      "version": "Low-Latency \u00b7 2026-06-16",
       "organization": "NVIDIA",
       "controller_type": {
         "id": "fsq",
@@ -1255,7 +1255,7 @@
     {
       "model": "sonic-low-latency",
       "label": "SONIC Low-Latency",
-      "version": "Low-Latency · 2026-06-16",
+      "version": "Low-Latency \u00b7 2026-06-16",
       "organization": "NVIDIA",
       "controller_type": {
         "id": "fsq",
@@ -1445,7 +1445,7 @@
     {
       "model": "teleopit",
       "label": "TeleopIT G1",
-      "version": "track_g1 · 1ebd341d",
+      "version": "track_g1 \u00b7 1ebd341d",
       "organization": "Westlake / SII",
       "controller_type": {
         "id": "dense",
@@ -1483,7 +1483,7 @@
     {
       "model": "teleopit",
       "label": "TeleopIT G1",
-      "version": "track_g1 · 1ebd341d",
+      "version": "track_g1 \u00b7 1ebd341d",
       "organization": "Westlake / SII",
       "controller_type": {
         "id": "dense",
@@ -1521,7 +1521,7 @@
     {
       "model": "twist2",
       "label": "TWIST2 1017-20k",
-      "version": "1017 · 20k",
+      "version": "1017 \u00b7 20k",
       "organization": "Amazon FAR",
       "controller_type": {
         "id": "dense",
@@ -1559,7 +1559,7 @@
     {
       "model": "twist2",
       "label": "TWIST2 1017-20k",
-      "version": "1017 · 20k",
+      "version": "1017 \u00b7 20k",
       "organization": "Amazon FAR",
       "controller_type": {
         "id": "dense",
@@ -1597,7 +1597,7 @@
     {
       "model": "ufo",
       "label": "UFO FB-CPR-Aux 192M",
-      "version": "FB-CPR-Aux · 191,995,904 training steps",
+      "version": "FB-CPR-Aux \u00b7 191,995,904 training steps",
       "organization": "RoboParty",
       "controller_type": {
         "id": "fb",
@@ -1635,7 +1635,7 @@
     {
       "model": "ufo",
       "label": "UFO FB-CPR-Aux 192M",
-      "version": "FB-CPR-Aux · 191,995,904 training steps",
+      "version": "FB-CPR-Aux \u00b7 191,995,904 training steps",
       "organization": "RoboParty",
       "controller_type": {
         "id": "fb",
@@ -1669,6 +1669,82 @@
       "joint_mae_rad": 0.12344716276354918,
       "anchor_height_error_m": 0.01808194642830261,
       "anchor_gravity_z_error": 0.01143202096616471
+    },
+    {
+      "model": "holomotion-v1-5-0",
+      "label": "HoloMotion-1.5",
+      "version": "v1.5.0",
+      "organization": "Horizon Robotics",
+      "controller_type": {
+        "id": "moe",
+        "label": "MoE",
+        "description": "Reference-routed Transformer with 1,024 experts and hard Top-2 routing.",
+        "source": "https://github.com/HorizonRobotics/HoloMotion/blob/ecbbf2d3cc1ceac9776416778658489907a73565/benchmarks/motionchallenge/policy.json"
+      },
+      "icon": "/assets/model-icons/horizon.jpg",
+      "icon_label": "Horizon Robotics",
+      "benchmark_id": "lafan",
+      "benchmark_label": "LAFAN1",
+      "robot_id": "g1-29dof",
+      "track_id": "lafan-g1-mjwarp-no-linear-velocity-v1",
+      "termination_mode": "unified",
+      "failed": 11,
+      "passed": 29,
+      "total": 40,
+      "completion_pct": 86.98024521157312,
+      "evidence_file": "holomotion-v1-5-0.lafan.json",
+      "verification": "independent_cpu_trace_recomputation_passed",
+      "full_mpkpe_world_m": 0.9146034965653701,
+      "full_mpkpe_xy_aligned_m": 0.025891593430964487,
+      "full_mpkpe_xy_yaw_aligned_m": 0.023439674695380615,
+      "full_joint_mae_rad": 0.059980247077866,
+      "full_anchor_height_error_m": 0.012429716676347636,
+      "full_anchor_gravity_z_error": 0.012407941512991284,
+      "mpkpe_world_m": 0.7862604082786115,
+      "mpkpe_xy_aligned_m": 0.026108849143738254,
+      "mpkpe_xy_yaw_aligned_m": 0.02314614609828186,
+      "joint_mae_rad": 0.06007633956883877,
+      "anchor_height_error_m": 0.012199479571533165,
+      "anchor_gravity_z_error": 0.012470821074568454,
+      "evidence_sha256": "aa9956bdb3ad0a66830b96d78b8bb7d91161de6307d71c555e5997f11505864a"
+    },
+    {
+      "model": "holomotion-v1-5-0",
+      "label": "HoloMotion-1.5",
+      "version": "v1.5.0",
+      "organization": "Horizon Robotics",
+      "controller_type": {
+        "id": "moe",
+        "label": "MoE",
+        "description": "Reference-routed Transformer with 1,024 experts and hard Top-2 routing.",
+        "source": "https://github.com/HorizonRobotics/HoloMotion/blob/ecbbf2d3cc1ceac9776416778658489907a73565/benchmarks/motionchallenge/policy.json"
+      },
+      "icon": "/assets/model-icons/horizon.jpg",
+      "icon_label": "Horizon Robotics",
+      "benchmark_id": "seed",
+      "benchmark_label": "BONES-SEED",
+      "robot_id": "g1-29dof",
+      "track_id": "seed-g1-mjwarp-no-linear-velocity-v1",
+      "termination_mode": "unified",
+      "failed": 1002,
+      "passed": 128559,
+      "total": 129561,
+      "completion_pct": 99.52105187147517,
+      "evidence_file": "holomotion-v1-5-0.seed.json",
+      "verification": "independent_cpu_trace_recomputation_passed",
+      "full_mpkpe_world_m": 0.0766599727221363,
+      "full_mpkpe_xy_aligned_m": 0.01766021047754928,
+      "full_mpkpe_xy_yaw_aligned_m": 0.016807792043378594,
+      "full_joint_mae_rad": 0.04714005018727087,
+      "full_anchor_height_error_m": 0.007794474884998246,
+      "full_anchor_gravity_z_error": 0.004621496908883683,
+      "mpkpe_world_m": 0.07538248426993586,
+      "mpkpe_xy_aligned_m": 0.017548931497205968,
+      "mpkpe_xy_yaw_aligned_m": 0.01671166420633756,
+      "joint_mae_rad": 0.04707774739372173,
+      "anchor_height_error_m": 0.0077391783041810295,
+      "anchor_gravity_z_error": 0.004455017207081476,
+      "evidence_sha256": "f6bbb4f7548ee8021d930a79f8893c130bc2bf5957236ff6a20b6e96138ae48c"
     }
   ]
 }

@@ -1,0 +1,1064 @@
+{
+  "protocol_id": "lafan-g1-29dof/mjwarp311/no-position-no-linear-velocity-v1",
+  "protocol_sha256": "d573e641567550bddae48f987dfddbd44cff94cc8ff669613d91c6597d86bc32",
+  "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+  "runtime_sha256": "2192617aed9012d5d1f5c19976a7995bb9016241ae69d2a67233a16462b11a19",
+  "source_sha256": {
+    "sdk.py": "e41424d995d56f7d2397fc35f0cf81bf06f71c72d12a41732e9ba69948752818",
+    "cli.py": "55b5bf5fcf050a56f7bd7fcb6e019e7d476e0560249297ea83ca721d830a6f3a",
+    "run.py": "4444771ebd372c33cf8ed562cb7cac281575d7a9b1e5e4743085c451621ae5d1",
+    "validation.py": "2be67e2134c5b454da39e4963f9e6225acf4a121aef5cbd4ce60761b8360811f",
+    "resources.py": "542c63aaa893f37ddbd16f8a7fab2b69a48871f4978587234480247212b52c88",
+    "verify.py": "3d615ca3f1a044d87819d0780bafe48ff1670f70e50281e44ca3150eb62f0aa8",
+    "__init__.py": "d3082677e4d28567d762c14eaf4142f9c8c52e255ef454915ce1c8dbbe189458",
+    "__main__.py": "3ab80264616855ad31e16e33a9f573ce3eeffb9f20954be32a0f5f786d0749f9",
+    "merge.py": "4c294f37da878a061edfce055185fb574a47322b81c28d56a6eb6d95882f11d9",
+    "physics.py": "287dcf2e048a02fd62f0aeee6eea1c9f8a7aa4c3c2f92ef6a4c2cb01c911f696",
+    "entrypoint.py": "6afbd2d587926eb36e7efcd5191e0a4b4d3bcd3a5176bc8f2dd35243400d7d67",
+    "adapters/kinematics.py": "0c0a063574f35b0128c87f0258c8abc54458591be15af8ef80453d19b14c5320",
+    "adapters/parallel.py": "191b91713b4c3dbb3ee41833bd184609141521cc70652ae311db798f0a89cf41",
+    "adapters/__init__.py": "6b21fac18eb2fc4321f898ac06f87b5b0af9b37b0893af4b62e9683e9112f9f0",
+    "adapters/configured.py": "2aa39d0bc511d224cf3d97528956475a23025e143da185bcc35a643937bf3f3e",
+    "adapters/onnx.py": "96a3ec32153ba6513694a2f626e783e70f82af05c61e0f55ecdffdab2ad83ba9",
+    "simulation/warp_physics.py": "dfb9fae9926c0547c5c65d516618ade9db220ad3ded9487404caa0d60505095d",
+    "simulation/array_kinematics.py": "6ce1ade185e538e21bf8a76b0522112edd0221563629b73ddc38e8bbf23e3acb",
+    "simulation/scoring_cache.py": "507a8fac09cc12bdeb6867442fe4a4f75ea396a70bd4b101917809af53f003bb",
+    "simulation/array_reference.py": "3a3604ffb450248e19be2b219e9cad6a44cf04ec638d4ff21a79e3731fddb473",
+    "simulation/tensor_reference.py": "c346f1f86af54510795380aec3495161063074ca3601a9c9c5ca1d574c107e24",
+    "simulation/__init__.py": "e55bc2093a4966a4477e94f208028b6a56d4338951a14df2692d4070d955b531",
+    "simulation/tensor_math.py": "d2e448ee3b87d4a56b4bfdc89382fd9875f447a3537c3d23e1b7be2e5e440c1a",
+    "simulation/batch_dispatch.py": "78db381df646a8eb3277d4e548b0b02ec1e6a59967c0779b2c697d1df45eb89e",
+    "simulation/vector_physics.py": "58534249e06f4d5e05fb8f8c41a6f721c3de0790ef2caa3ab748d7a9b7a40e87",
+    "simulation/physics.py": "0c196c4c19825fff2adb07793532dd657284edd71817d0a00bf2eb1db9ce07e6",
+    "networks/torch_graph.py": "6020028fdd1c1419af845ef99ed2c3b9ef493b8374a550a4885c709eb97106d5",
+    "networks/__init__.py": "4c5f9916a01bd744eb9782d883d0d2d4acfc938528b418b689365516e43928df",
+    "runtime/observations.py": "36549cd734a9cc424576db25dd8214a7b75160640e1f5c0f4ad9d33049cdfed5",
+    "runtime/progress.py": "b627caa0b89fe35ed3f0c4c965c83c048704cedcf8e2042a8af8e4b452ae08cd",
+    "runtime/cli.py": "d3e2bddaf8d0e2eeaf08b4077421a58e55e26b256c9826e2e30b0e048ea4be29",
+    "runtime/mjwarp_entrypoint.py": "8c5bc56123546a46d2f2e362b1c0d6f84d0704dfd6c71f1d8a1759aa337e237c",
+    "runtime/scaffold.py": "af83aed1371b7fe625c039b89c90ba5dc81846569c5edbde62dbec490ed46e24",
+    "runtime/__init__.py": "21d344df033463914ac6fbab0dbe11334506b830ddee789c7d22267473a7c406",
+    "runtime/loading.py": "49a565db0bd0e502dca07c4a8f60c853e749027f4d1363d01b92191cd8eda124",
+    "runtime/entrypoint.py": "5464fd9a57573f84cb9e26364b2bef41e8460c0ff6e31b9ddd9658cc2ad84081",
+    "runtime/policy.py": "dba0951443a4a54b4e98cf05e42c7697176f1b64774f7309425e2a59f18c255f",
+    "evaluation/paired.py": "752326fe44096f49fb5a4b68fe3e973fe577313b01b639dafc622b5d79e5cb18",
+    "evaluation/rescore.py": "ff09639bbf3dc2825162566696c2a7ee76d8bdbae3058772bc3f055cf381ef59",
+    "evaluation/tensor_run.py": "35d1b6161d8872dae3fbc9e24647ed7e5c9d155f5fe68a3854e10a49fd374666",
+    "evaluation/run.py": "701b0b6ddcd4f14d5156e455fbe9f2ad0b8a7e8d2f6c42bb89c680ae5cf13ff4",
+    "evaluation/verify.py": "e834c96f611925a549dec18534261105b0bb6e08bbd82e0a60edd6ba9f4b2dc8",
+    "evaluation/__init__.py": "24adeabfa8b0228055f0e21f14f7ae88ca553099729a6d5324959c8276cbb106",
+    "evaluation/regression.py": "be096acb9ff93552d02176ede6e1388b7567e30c304644f9d083d043af746629",
+    "evaluation/traces.py": "943723e8b093ec0505f7d33e6de9f92ce30d7a8802f7046168096cc5efd43303",
+    "evaluation/tensor_metrics.py": "4c342724dbcfb9bdbe0c0881d60de44a8d071690fb8687a292d3d9d59ee13525",
+    "evaluation/array_traces.py": "8f6729c5dd27999f70a2aabccb04ea733c741b90a8ab4c31785191c5b00e6ef8",
+    "evaluation/alignment.py": "a136a30b5afd8771f6918335cc0743065d74a6bbb02d6b420cc50f74043d4efd",
+    "evaluation/batch_metrics.py": "f2987bbf148c48e10d618deffb0584d4837c94147c4f81563b1b95491f9a6539",
+    "evaluation/reproduction.py": "253fe24a6f21f9ce3695cb35f6952ee1021f1efedae1b23201e50cf8ea23c008",
+    "evaluation/tensor_verify.py": "52e907acfd91465ea80c8e42bfc86e1f9449fd64dbf176e6e48502a970f00a6a",
+    "evaluation/merge.py": "017549a53b1c0e6bed36340f49c28ef87cfed15622f75c504feebfb5d4aa49ae",
+    "evaluation/metrics.py": "1a7eafd08de6c12bd25e5c2ffb087c085b9ac1e16f8ea7d28856d88f4a73a2e3",
+    "evaluation/accumulator.py": "5ea3913f8b0dae36ab85eabd5c8f876e4ae380075997a6fcf4eacf90f4b247cf",
+    "data/prepare_v3.py": "8b41cecabc35d79b276311660d53efbbc0cf1475c898c4e969601c6fee141bfb",
+    "data/bones.py": "164aa2f73efd7714cc7772f037563a85886951affdd6229d7690dc716ff63853",
+    "data/prepare.py": "aaa70926d7d91837104762eea3c310f0ef1701975d7a3accfd8e1ff0e317d973",
+    "data/array_reference.py": "7080c3721afb0e54a47d8c87ff5c770864c9eb9f392a51fcfc74afa53fd14e10",
+    "data/lerobot.py": "1b315db976adeb066b25cd078a1c22d048764b676b6041742312bf9d3a6dac82",
+    "data/__init__.py": "f7915c29e75dd7f4922505e3ee403e17bb86fc289e52b57f6dfbdbba73c4beab",
+    "data/bodies.py": "b0e3ed2ecefc55f0530aee8cfcbb20c8aaa9cd3b4ebc53b02469bba167b99df4",
+    "data/reference.py": "fcc1fa03676d3bdade248322d37e64dd6c2b2a3587fee88703bb9a1b567e06ac",
+    "data/selection.py": "bd830010c0d04068b4e09ac5945762bd23b73bf6f03c4129630eb93ea9e06544",
+    "data/dataset.py": "7e0786ac88925aa5f4cb0d6f5917b66cd1b93283d4df6ba2a80f2e06d4c055d6"
+  },
+  "adapter_sha256": {
+    "convert_weights.py": "b63fda73b78cf92d9b6b3a8f1a2ae275e776b7bac5c2fe185d115914a5ac5e6c",
+    "evaluate.py": "904d5d231d7f9c7ab820ec8f2b4e3d6c92693e11e2576ab9816f320916818726",
+    "validate_inference.py": "e91c4dc0627180b7113c84703ce83092dabe30e63624e093c0c989755378b61a",
+    "tensor_adapter.py": "499dc9715cdb1972e0a3d72e4c958d29c78004b9893d6cfaeed147a9d920b33e"
+  },
+  "converted_weights_sha256": {
+    "policy.pt": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "conversion-receipt.json": "56d3f12003bdf9682ff6797efd143a01c2809fccf4df42554aec5afbc066dbe1"
+  },
+  "dataset_identity": {
+    "dataset": "lafan",
+    "converter_sha256": "aaa70926d7d91837104762eea3c310f0ef1701975d7a3accfd8e1ff0e317d973",
+    "pose_format": "xyz-xyzw-joints-f32",
+    "source_manifest_sha256": "113b15cbb133fc1f8f873ad310a13c433d552f77137bde1b43426a2b55af1060",
+    "key": "93945c1d9300bae5c7485d50618016ee9dfabce4d874f0e9e057bc55aefa1560",
+    "joint_names": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "fps": 30,
+    "poses_sha256": "bde93282caa92df280b8a8147bc8bf38a37a5d080d8bec8b63e5831fdde6d814",
+    "preparation": {
+      "workers": 1,
+      "source_validation_seconds": 0.3100674897432327,
+      "conversion_and_output_hash_seconds": 1.327756229788065,
+      "total_seconds": 1.637825507670641
+    }
+  },
+  "engine": {
+    "backend": "mjwarp",
+    "precision": "torch.float32",
+    "versions": {
+      "mujoco": "3.11.0",
+      "mujoco-warp": "3.11.0",
+      "warp-lang": "1.18.0",
+      "torch": "2.14.1"
+    },
+    "worlds": 40,
+    "substeps": 4,
+    "nconmax": 100,
+    "njmax": 4096,
+    "cuda_graph": true
+  },
+  "control_period_s": 0.02,
+  "physics_dt_s": 0.005,
+  "summary": {
+    "success_count": 29,
+    "completion": 0.8698024521157312,
+    "full": {
+      "mpkpe_world_m": 0.9146034965653701,
+      "mpkpe_xy_aligned_m": 0.025891593430964487,
+      "mpkpe_xy_yaw_aligned_m": 0.023439674695380615,
+      "joint_mae_rad": 0.059980247077866,
+      "anchor_height_error_m": 0.012429716676347636,
+      "anchor_gravity_z_error": 0.012407941512991284
+    },
+    "prefix": {
+      "mpkpe_world_m": 0.7862604082786115,
+      "mpkpe_xy_aligned_m": 0.026108849143738254,
+      "mpkpe_xy_yaw_aligned_m": 0.02314614609828186,
+      "joint_mae_rad": 0.06007633956883877,
+      "anchor_height_error_m": 0.012199479571533165,
+      "anchor_gravity_z_error": 0.012470821074568454
+    }
+  },
+  "timing": {
+    "rollout_s": 1246.6621938347816,
+    "vector_steps": 13655,
+    "parallel_envs": 40,
+    "active_transitions": 441120,
+    "mean_vector_step_ms": 91.29712148185878,
+    "transitions_per_s": 353.8408417143843,
+    "scope": "policy, physics, scoring and slot refill; excludes setup and initial reset; includes traces when enabled"
+  },
+  "traces": [
+    {
+      "path": "trace-00000.npz",
+      "sha256": "05505dbdd67fa84cc8781167bf9459c29f7a37fd212de55a52cbe5d39e2db8af",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00001.npz",
+      "sha256": "7207c22517b655bc7d4f42d949f4176259195e9d9da4d71880526bea926e0ce9",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00002.npz",
+      "sha256": "0c0320faec3bec5de3de9ff9d33547a8fc13d91357ad1691ae39b0400768fc81",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00003.npz",
+      "sha256": "2276f130870856a9df49af11aee9b4f7560eea5bb4e6e5830e52f736cf22b7ba",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00004.npz",
+      "sha256": "7aa809ebcfa43a593d11b30f6ad8bcfb0451261d8f5925fd6d03c9f43ca8827a",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00005.npz",
+      "sha256": "4118e2fa48b56e8086d1f354e671803d3c2b709f0a7d99af32ccefab3ec86ea1",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00006.npz",
+      "sha256": "1144b4f570d3f16d45e4984afff27ff3a8a0be95fdf8b9b2470652b7ead68021",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00007.npz",
+      "sha256": "89bb042b57b25a9f8d7ce0b94ed5a4b779f73a507e647ad6435d7a365e4eaf68",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00008.npz",
+      "sha256": "3fa60d5b88c47cd3dde3d7effdb4fd7314392f47a49d2c675e625d855fdfa2e0",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00009.npz",
+      "sha256": "b7b3548a5fd4606b45670c000dbe7f98157e0e810d923a0cfb6df3a8047d5fc6",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00010.npz",
+      "sha256": "406ddc62237728300b7812de257a3318109cc7c93c6cf0f02e948cf0658f7821",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00011.npz",
+      "sha256": "4d1ec0e9adf2a592b6c20d0a488a10b43f6f4343a14feab9f938cd74f3d36336",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00012.npz",
+      "sha256": "6857dcd87a13480e05e13857f22fdf9a23fb80515a06b463fff56e273a113c28",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00013.npz",
+      "sha256": "858d275270343b9bd0c81eb735d0caa04b470ddedec0f1abf5ab32e752ef9e73",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00014.npz",
+      "sha256": "af1f66286ad15e365b6d98da9d3d56cb7bc57ff1fe73eefe232f625e91f58ee2",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00015.npz",
+      "sha256": "d6c1f5151636f2bd65b2d31826a7a250e0a54364f88b68fa3525e59cbe1ab3b2",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00016.npz",
+      "sha256": "1d8f3fcaa4e47d799b0ece6a1cd465a136a18a4a0c89bb06b1e7396dce759ebf",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00017.npz",
+      "sha256": "20aef512832647728f5049f6d82005b55e065cfbe9d90931a3fc779b30d98207",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00018.npz",
+      "sha256": "1a7b44451bc9e6c63bc6f5ff925205ed101e77065c5f6cd59d781e23491e2e37",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00019.npz",
+      "sha256": "dc6b927559e555de1531c904dde2a913b64911d29a2d55e725180f65de0465b2",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00020.npz",
+      "sha256": "9ba767799fa3cf4f946b40c3ebec755e2e6989814f8c199741872755e58bdadf",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00021.npz",
+      "sha256": "23c0aff5c885f7194c0c6b7826d50c5535868fa948d0e85b7a307e7f2cd9858e",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00022.npz",
+      "sha256": "8268305eb1ca8e45f68d13517dc1e06c3d17cd80195aec5e68c0771c56ac3ec6",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00023.npz",
+      "sha256": "03e84270da6e4ca76a8d26c1ad9c55090ff5acceeed59ff9d7725793a3f151aa",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00024.npz",
+      "sha256": "fd844dc8231b44952d8ba27bd4708e98ea751147e33373829cb08aa2c1dd8e50",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00025.npz",
+      "sha256": "2bc7eb75f187b2c2803b0476be6112e467ec2f273c1f674ab25f36e796a7124e",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00026.npz",
+      "sha256": "5ecef822b6dc8464b914aab691c3f7a76fbf6d4f6edc11ccd80ac9f121bc8071",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00027.npz",
+      "sha256": "ebde20fe879f0104f873fa887f541c7c88d50f1f4a82ed9588bcfae7fae01059",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00028.npz",
+      "sha256": "0bf81f350d8a43b7bd68716c57f070b674382f36dd9e60e3d7a25b9a68bfc9b3",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00029.npz",
+      "sha256": "1e73838c4d39c973285dae05468f749f10aa1d00bdd8173061fd34731ce6fe31",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00030.npz",
+      "sha256": "60f584d80a76180aa83899ea76c5a8eedfd09f1afe2b452d5d72a22f4f243b9d",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00031.npz",
+      "sha256": "7dd2bb9f2e1036b07ce6bb4b69f7fe91974d8d732f36172d62bf05b39b674366",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00032.npz",
+      "sha256": "407ba84b067ebd0ab75b8ebb51d9ccee21df59b33aad3d11c33a8ffe883b7eac",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00033.npz",
+      "sha256": "38a39116ca64da7fad955450c755ac4de76ca8a73027f19662d910a7dd109685",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00034.npz",
+      "sha256": "d6d37d0b8febcc514cca9d5700a9edfa8beaced385fc0228611291f655982d77",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00035.npz",
+      "sha256": "e3bd6161486b5a1b3479bc148c20159db26d2982dc68644cacee14db57f0352e",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00036.npz",
+      "sha256": "abaf8780bcd54e63b9730216a35725cefd14ccd3e7edbde9b6f654d4a5851889",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00037.npz",
+      "sha256": "42875ec8b84ecb7367dac164fee9b7ddfb2f110e863a5f48ce2c597303dfed1c",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00038.npz",
+      "sha256": "41b2d509df0a9aa9be6f4d495d000cc13955ed15a6ba46fbec867f7eedc87008",
+      "samples": 5120
+    },
+    {
+      "path": "trace-00039.npz",
+      "sha256": "3fac47b0c1e0334b61f2969bb31f2216031567ed58270fc519eed42dfd5d723d",
+      "samples": 5109
+    },
+    {
+      "path": "trace-00040.npz",
+      "sha256": "63ba2b79816f664d194e232e63a8a75929622e775109c9a5f3237473b4f5a631",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00041.npz",
+      "sha256": "ab3ea0df7b4422771a2f9a6f18dc40aef63d26f2f2bab2087232cbf3e3e62601",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00042.npz",
+      "sha256": "051f46b2e909b5c87aa0732a0705b40ca14e9ef6b19c374557d9e77bf04eb074",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00043.npz",
+      "sha256": "91f1f6ae86653f059c48662b3432495427b3e5460f9b95fbf725f7b27133498d",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00044.npz",
+      "sha256": "52397d21a4b2b3d0b342d588efcdaaa71cadedfc64170b3dee1c4b97286d9a69",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00045.npz",
+      "sha256": "73b0b5af959421de26248469b74a77785239906356f6faacfdfaee9f23630e23",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00046.npz",
+      "sha256": "d9003f6df84b67994f83c78c90d608a6395b93aa5af3a2ac01fa5865a91d500e",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00047.npz",
+      "sha256": "7f9d1f3016251151a25ccca922d9d053babdfa76d1d08e94ad94e09d0fe48065",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00048.npz",
+      "sha256": "2d1cb1b862bd6b8f8f248e1bd93f94778f837a598fc30f2351b67d2c3b2aa09a",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00049.npz",
+      "sha256": "38407cdae82c39d58e24ce5f93e2a132840f997511c2fad3eb22276c320e5ede",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00050.npz",
+      "sha256": "901826ddbebf0f34e05cdb4e574d546814dc088b3604895046132d8ac50d803d",
+      "samples": 4992
+    },
+    {
+      "path": "trace-00051.npz",
+      "sha256": "f10133a0da5c01d55e39ecbd77cb5cee18faa44089740e3df26fce426f51199e",
+      "samples": 4746
+    },
+    {
+      "path": "trace-00052.npz",
+      "sha256": "372482d9f7a3b14d2858fa8f8f1d73563a0bca8d83ad8735d191e2b4bee92782",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00053.npz",
+      "sha256": "bbca0963d56e91f35c3b3a0cad825f0363188864462348bf74e978fce84a47f2",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00054.npz",
+      "sha256": "5fae22968e257cd1e2dea5b8c9e79494c9844bb33db34891cbfb226b254fc9bb",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00055.npz",
+      "sha256": "49129bc7f7649ad4f87682ad5fd189c0be03e9c4adb0e988acd2eaeb468be34a",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00056.npz",
+      "sha256": "36beb9259915a3e97a54eadc1f7cb8fee879bf5acc90cb3285404c5a203cc75a",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00057.npz",
+      "sha256": "2e3b8b12b941e97a16b2657d9a5c9883568a305f987d4490a03135b354061d03",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00058.npz",
+      "sha256": "6c5bea4d09eb4112169bb68207d8f4c9422dd7276887e4c080c7345f40f95ed5",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00059.npz",
+      "sha256": "51ba57b6e38d5c7c1f0cabe095083ec3023c1fdf3f9cd9e4fa750e44f517828f",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00060.npz",
+      "sha256": "acf0bc53aa91dee88c38cce0320e78fbcfcef0aa6f174725b111d778934719af",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00061.npz",
+      "sha256": "f2e5bb6a0458d43c56dffa005288f7e5df2327254a1917ad8cb92540b6da0c73",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00062.npz",
+      "sha256": "6d1bd45396f9caa106c1fa4c79d0a8e5e9dc1139cb50697538d16d701b27a3cb",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00063.npz",
+      "sha256": "8cb0106624834b6d54ec42732d55a23543dfae3d09360eef2414199bc5938fb9",
+      "samples": 4608
+    },
+    {
+      "path": "trace-00064.npz",
+      "sha256": "b63fe4de07766a333d2c484d1c762948dc2335012668f46922aeb12e2700564b",
+      "samples": 4233
+    },
+    {
+      "path": "trace-00065.npz",
+      "sha256": "437de6527d6a8312b84a603caeb0c3ae15aa4100f8a745369934eb676f5f36d3",
+      "samples": 4110
+    },
+    {
+      "path": "trace-00066.npz",
+      "sha256": "f5d6624e2daa189386c3405f060faddb063e798d9121f295773bf617b9e451ae",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00067.npz",
+      "sha256": "ed33722d7000a723bd63831171ec095cbda2697e7a7e2863d1a704280c7cc871",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00068.npz",
+      "sha256": "f3d954734097a61ae00b1cdcba34585113c5123ae2657fb6464fb24508746f0c",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00069.npz",
+      "sha256": "92d5da9c79e9398ea17636876f6b0efce279bc234e96f105dd3ad5982c5855c0",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00070.npz",
+      "sha256": "b7a26e5b35312489cc2e5fac8ea0104eee1c214ac6249794bf3436ed4fdcf576",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00071.npz",
+      "sha256": "524be9cef18005c7ac9e978bd4b8e60c1f4a2bb7e83b19c104f9115dc8902a3b",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00072.npz",
+      "sha256": "f089d8297ee90192f0107c46febdad37738cc69876d7c781abbb088d9878bc37",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00073.npz",
+      "sha256": "ee8a453a124c253c84c55962343e6845d56df172c9745229e81b1775141593f2",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00074.npz",
+      "sha256": "adc69514f86ebc732772fede908d16aadb6f634bd4ac3c5c353b0df19a4220d5",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00075.npz",
+      "sha256": "bac2f87f2c15fafe9c7d0d5ef6a12267edebfe9f4ca778c0943dda151c9f1587",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00076.npz",
+      "sha256": "d4f5efc892fc5d980ec8dac86caa52cd68c1981b54e269c7ad4dff334b555db7",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00077.npz",
+      "sha256": "e4f8a1c873d094370a005ee5572d9a2164cc228c989557a32beaa0ce6700452e",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00078.npz",
+      "sha256": "73ac18f9e0ce37eebc487738f0503f7eb9d7e03384aad894d5b8d46954217968",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00079.npz",
+      "sha256": "fa7d9f0fdb606d0cddb942ea7cdc707178ad1140205ff34f730226cbef27bd65",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00080.npz",
+      "sha256": "4202c3e67cb87fa80111fea2d5b5a7eb8bf96698fda8b08d480f5ddd62db62ba",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00081.npz",
+      "sha256": "72358c8d7353868bfe64504fdbd8dbfe691da32b46fd1dea9078f91e7b281b42",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00082.npz",
+      "sha256": "d55992487c691448e5cedec8d1723e92d067a8ff985df9b1a13741eff77b9b85",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00083.npz",
+      "sha256": "b622fbfbafde8713775f8a31debb6744d70ffd834cf4f18b8930ddcfffd1a014",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00084.npz",
+      "sha256": "60ac27d41804f249697e8686d657bf3dab72d473be02b5cc8a41d53871b6bcac",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00085.npz",
+      "sha256": "0551647b4527235a69fafa4cf7bbb007af3394733f8cce5b939c53f8ff79f70e",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00086.npz",
+      "sha256": "5aeb14c597b2063b3523bda7abebfffb61361a8337c973e287b40eb6d308c682",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00087.npz",
+      "sha256": "74c2ce55251a41c18deeb0e8daaab716c82342e8a6ef35dc423002938389cb2d",
+      "samples": 3840
+    },
+    {
+      "path": "trace-00088.npz",
+      "sha256": "102c6e13403b932d8d8138d8769389beeb6b3fb2488c911da9600c7a00075ce0",
+      "samples": 3300
+    },
+    {
+      "path": "trace-00089.npz",
+      "sha256": "dd89c2d03714c00db2cb374024adbcfa2db7765a827941c6dcdee4e5ddd21374",
+      "samples": 3200
+    },
+    {
+      "path": "trace-00090.npz",
+      "sha256": "f3249ae1aa97a1452d0e2b1b757839375cbfeb17535ef0bba552188d2e49a027",
+      "samples": 3200
+    },
+    {
+      "path": "trace-00091.npz",
+      "sha256": "ca8be7041e8c419ac6b2165e00610c8b3d59ba2b87666e34531bea7610ef2ffe",
+      "samples": 3200
+    },
+    {
+      "path": "trace-00092.npz",
+      "sha256": "4ba334a99eb4f54e44431cc6afc7a54161abff42f10dacceaf38604f5964ed33",
+      "samples": 3172
+    },
+    {
+      "path": "trace-00093.npz",
+      "sha256": "e30722fe35557018f7e2a7ddc7ae9d592e2de56c442c38bab44a5b2a4320e4ef",
+      "samples": 2575
+    },
+    {
+      "path": "trace-00094.npz",
+      "sha256": "4d6b7f0f48b4fb7b4027924ea4310bd9d7f497d1c7842e2752721bb1c73bb67d",
+      "samples": 2560
+    },
+    {
+      "path": "trace-00095.npz",
+      "sha256": "98f168f3cedfd2074842482b3051346581e5ca46e5bb9850b9be05657e05e216",
+      "samples": 2072
+    },
+    {
+      "path": "trace-00096.npz",
+      "sha256": "efaa6cd3ad00ffc6fbdae0e3d961fd46a35901ee859fa9908aa31bbc9ac371bf",
+      "samples": 850
+    },
+    {
+      "path": "trace-00097.npz",
+      "sha256": "da5347d69cbff721d8e8496b14359ef70e25fc5b6cbb1431fe3b04d8ec427dec",
+      "samples": 640
+    },
+    {
+      "path": "trace-00098.npz",
+      "sha256": "968a212ddafd820da5f2685aadcdb2e7295aa4897ecc666b8fd2bfd2df108677",
+      "samples": 640
+    },
+    {
+      "path": "trace-00099.npz",
+      "sha256": "0325f941632ede0f21e715376d765e35a9cab22a1314ebc3791733c3ae7fa51a",
+      "samples": 640
+    },
+    {
+      "path": "trace-00100.npz",
+      "sha256": "4c316a86609b65913d1a6d15a1c672011d7cab0ce589aa59f0c68f003137056a",
+      "samples": 640
+    },
+    {
+      "path": "trace-00101.npz",
+      "sha256": "89ffb9eddc2318ed9e1a0b517da85f142aced9a43697cc411489d1a921684354",
+      "samples": 640
+    },
+    {
+      "path": "trace-00102.npz",
+      "sha256": "d2c151965ad5424223c533045e62953deb1f5e2b9f004784f84ddbb0413bcbea",
+      "samples": 283
+    },
+    {
+      "path": "trace-00103.npz",
+      "sha256": "89708e2f22661b39b252b3008edf0eed124a2625895ca16cce09453b7d1be517",
+      "samples": 256
+    },
+    {
+      "path": "trace-00104.npz",
+      "sha256": "2963d50a4e99453708626bc1572cfec7d579521f22cae343e8f443548db5032d",
+      "samples": 256
+    },
+    {
+      "path": "trace-00105.npz",
+      "sha256": "829a2f3804114f0d607308d626dbb0362706d0428f53d1c736a8b53bf1a54f36",
+      "samples": 256
+    },
+    {
+      "path": "trace-00106.npz",
+      "sha256": "8c04d34017aacb0d1e416a863872d1635bd09a7123788c65ce7da6d81d010120",
+      "samples": 174
+    }
+  ],
+  "checkpoint_origin": {
+    "status": "author_release_verified",
+    "model": "holomotion-v1-5-0",
+    "sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "author_release_url": "https://github.com/HorizonRobotics/HoloMotion/tree/ecbbf2d3cc1ceac9776416778658489907a73565/benchmarks/motionchallenge",
+    "artifact_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+    "verification_scope": "Pinned official Hugging Face release; the complete local checkpoint SHA256 matches the publisher artifact. The unchanged author policy export supports native batched PyTorch inference.",
+    "runtime_weights_are_original_author_artifact": true,
+    "official_author_weights": true,
+    "original_files": [
+      {
+        "artifact_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+        "sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+        "bytes": 1624424805,
+        "local_complete_file_sha256_verified": true
+      }
+    ],
+    "conversion_chain": {
+      "original_format": "author-published PyTorch policy export",
+      "original_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+      "hook": "convert_weights:convert",
+      "local_batch_format": "original PyTorch policy export (policy.pt)",
+      "numerical_evidence": "validation/independent-inference-4096.json"
+    }
+  },
+  "result_sha256": "7472f1e49c1d8d5bbd11fc1d4ae2703915e21d9ef9ed34abcd69d6191c737057",
+  "clips": 40,
+  "verification": {
+    "verification": "independent_cpu_trace_recomputation_passed",
+    "clips": 40,
+    "verifier_sha256": "52e907acfd91465ea80c8e42bfc86e1f9449fd64dbf176e6e48502a970f00a6a",
+    "max_metric_abs_error": 5.414939663328511e-09,
+    "result_sha256": "7472f1e49c1d8d5bbd11fc1d4ae2703915e21d9ef9ed34abcd69d6191c737057",
+    "scope": "Trace consistency only; a separate clean rerun is still required"
+  },
+  "runtime_snapshot": {
+    "id": "holomotion-1.5",
+    "history": 8,
+    "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+    "control_period_s": 0.02,
+    "reference_offsets_s": [
+      0.0,
+      0.02,
+      0.12,
+      0.22,
+      0.32
+    ],
+    "tensor_entrypoint": "tensor_adapter:HoloMotionPolicy",
+    "tensor_conversion": "convert_weights:convert",
+    "weights": "checkpoint_final.policy.pt",
+    "weights_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "weights_url": "https://huggingface.co/HorizonRobotics/HoloMotion_models/resolve/90ac7beed2977b37ad1068b2bb7174da89bbff58/HoloMotion_motion_tracking_model_v1.5.0/checkpoint_final.policy.pt",
+    "inference_config": "policy.json",
+    "inference_config_sha256": "3157ffc72406cb55c157cd3ef1756a5aa4bc527ea1f587e38f723d04f4043307",
+    "observation_contract": {
+      "admission_sha256": "a0a71c976581a9daa3b406e662b5dd2cded64e1e6660144bc4a7336b8d54f52b"
+    },
+    "tensor_assets_sha256": {
+      "tensor_adapter.py": "499dc9715cdb1972e0a3d72e4c958d29c78004b9893d6cfaeed147a9d920b33e",
+      "convert_weights.py": "b63fda73b78cf92d9b6b3a8f1a2ae275e776b7bac5c2fe185d115914a5ac5e6c"
+    }
+  },
+  "inference_admission": {
+    "status": "inference_verified",
+    "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+    "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "actual_global_position": false,
+    "actual_linear_velocity": false,
+    "observation_sources": [
+      "joint_position",
+      "joint_velocity",
+      "root_orientation",
+      "root_angular_velocity",
+      "previous_actions",
+      "root_joint_motion_reference"
+    ],
+    "evidence": [
+      {
+        "path": "validate_inference.py",
+        "sha256": "e91c4dc0627180b7113c84703ce83092dabe30e63624e093c0c989755378b61a"
+      },
+      {
+        "path": "validation/full-batch-4096.json",
+        "sha256": "a423c2e6fbcf8666974beb3ad6e0050bd24e3ebf46c30687936f361cb3a10029"
+      }
+    ]
+  },
+  "inference_admission_sha256": "a0a71c976581a9daa3b406e662b5dd2cded64e1e6660144bc4a7336b8d54f52b",
+  "evaluation_core_revision": "e4b5c723dcc96be7ede18eb1277ef6ec447e2df0",
+  "author_source_manifest": {
+    "repository": "https://github.com/HorizonRobotics/HoloMotion",
+    "commit": "ecbbf2d3cc1ceac9776416778658489907a73565",
+    "files_sha256": {
+      "LICENSE": "e0a8d3638735b49a3d6b937f4923926b74b0770c07227afee395a701da67dec8",
+      "README.md": "993096e00a62da4042010258dff2a2398c02e8eac6df3e391b270a67105216e4",
+      "holomotion/scripts/evaluation/benchmark_checkpoint.py": "cb888ac583624931831dba9bd13feccfe07f3286cc648313bf3ad368aba162f5",
+      "holomotion/scripts/evaluation/supermimic_benchmark_policy.py": "286d6411f82ec4f42dd8914573bd5748c173edebbf56d1a04f2ec3f54877cc12",
+      "holomotion/src/algo/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/algo/supermimic/LICENSE.vibed": "e2cae9ced357038c7a3ae8b580d9afa6fea8e96c2cb1d703dadde48973d620ab",
+      "holomotion/src/algo/supermimic/__init__.py": "2d6d06ef7a474898cad5812082b33a39fdc53b7581cd28b67c68b2f91711dede",
+      "holomotion/src/algo/supermimic/networks.py": "2a12359390a72bda4999a61aa6561d7286b6bbbcc264ba220e45ec02c331938d",
+      "holomotion/src/algo/supermimic/reference_group_loading.py": "92ea674b86c5ba0195879ec9fc046550d13615a093196022c66dc1c461ce0ec8",
+      "holomotion/src/algo/supermimic/reference_router.py": "136aca3a06c062bc544cbce8ab2fd505a6225632d140b73159c80c393ec52ff3",
+      "holomotion/src/algo/supermimic/stage2_entmax.py": "a22f7a0f4e6ddcc22c68cbc8cef27d85a3fa2436726f8f51259198dcf62eca6c",
+      "holomotion/src/algo/supermimic/stage3.py": "bb81c74022be09efd37939b1a043bfec1906bc4533afd6d87ac12b0f7d2a92a0",
+      "holomotion/src/algo/supermimic/transformer.py": "91cb411a2e44a6c5ffa19d3e0d88a0431174e95477dc02aa98df14ab5802b2ce",
+      "holomotion/src/algo/supermimic/upstream.json": "d0871d4f5e2fd550c725fbf6d6d0896f23a39dd548664a406cc4c36efbbcf286",
+      "holomotion/src/env/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/env/reference_tracking/LICENSE.vibed": "e2cae9ced357038c7a3ae8b580d9afa6fea8e96c2cb1d703dadde48973d620ab",
+      "holomotion/src/env/reference_tracking/__init__.py": "3af95261a768ff82591d5bdaefb58abbbe82605966f9333669b184a014f37af0",
+      "holomotion/src/env/reference_tracking/heft_recipe.py": "2fa4e14502cbf5c9582f84fbeddba66d8a556f9d464ac58e2faa1354adc72459",
+      "holomotion/src/env/reference_tracking/humanoid_gpt_paper.py": "e371ae61a977fdbc24cd8bc976d64f26e2e2a732117364e096dfea81545e7c99",
+      "holomotion/src/env/reference_tracking/kinematics.py": "f57e8145451a2da0539cb8409aeac38a1b4440e41828380b85addfec3f9b52a1",
+      "holomotion/src/env/reference_tracking/mdp.py": "0be067dff5cf471fd1bc43c810b94b4f8c6fea076464af1db52c9c9a04e351b1",
+      "holomotion/src/env/reference_tracking/moe_observation.py": "ca09fd9819021e9cc9e070de908d6939dc720fe00be58b5ea57df8e05485620c",
+      "holomotion/src/env/reference_tracking/motion.py": "d89be60cb779019a027f6483da60dedd8706d39d1186bd5458e854c70c8816ee",
+      "holomotion/src/env/reference_tracking/release_objective.py": "11efb66ebba483fb1f77d2a7059f1ff5aafa960afa4767e221369585c9fa9849",
+      "holomotion/src/env/reference_tracking/representation_observation.py": "c2b85cad739b82f5205632c9f50abdf6c5f67176b0e477a37f0d501d037a9f75",
+      "holomotion/src/env/reference_tracking/robot.py": "6aa9d362bcdc0d86f46e24eaacaff57144cb8efba291046321fc002ed21baec2",
+      "holomotion/src/env/reference_tracking/rotations.py": "c172c609567cc19723468b0abffc83597269490ce6382df987321286afc80e67",
+      "holomotion/src/env/reference_tracking/scalebfm_repo.py": "442b6a3888cbcaf7ce56db6bd4289ce4b2016d3cee6ac429bb2a3b69aa3e7137",
+      "holomotion/src/env/reference_tracking/sonic_release.py": "06bcae4ada2ad12d121a3a6739a02d9bd4f4d98680f8af1771b58f437fd40c6c",
+      "holomotion/src/env/reference_tracking/supermimic_official.py": "81c64a48895290e285200bc9177c0bf66ab8f277e899c6ffaac3206c4b6b95b8",
+      "holomotion/src/env/reference_tracking/teleopit.py": "507e618ba907352b6bc545972c7fdd5b271f65a445da09784e5e4b1622f258ff",
+      "holomotion/src/modules/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/modules/network_modules.py": "d05a04690120afd1097c30ed078a9494c42e347047285c613079f33f288a502e",
+      "holomotion/src/motion_tracking/__init__.py": "ab2ad040af49acdbc0a83433b3b3004b96ccb9ecb136f33ed0ef4e343d6bd272",
+      "holomotion/src/motion_tracking/reference_observation.py": "48e5c23715ef79f90c70a9cd566ce1380f735ac1a13bccbc476a544e7af41343",
+      "holomotion/src/training/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/training/background_io.py": "f0ec857373abe77b9bfc0fe26d0dea1db6cbdb55fd322fdad31cfe7bc3c2b3c5",
+      "holomotion/src/training/h5_dataloader.py": "c4b6586337cb10d6d8bcf0865114dd0b98beba558a51f8afde32b0c5f1669436",
+      "holomotion/src/training/h5_manifest.py": "ef90f17dd41f736c7c899cae21323445a8674f48ad6446eafc5b20e7fd7c4f53",
+      "holomotion/src/training/reference_fk.py": "18cb309ecaa7b37c5b3359fc38ea24bd8a6b25a1560ac1208f0a8da354b7ce82",
+      "holomotion/src/training/source_adaptive_sampling.py": "143134ac39c8b2ab7f9a7c610615900aa0c98bf6a30490fe8230dd1cb4b72ccc",
+      "holomotion/src/utils/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/utils/torch_utils.py": "0754b20b634681e3aa1237429234e6ca7a9167ebbbbc40f944af98e998368b28",
+      "pyproject.toml": "a92883067747119a8e3bf357f38a20710e17261fc6eaee4eddd452d7d1149468"
+    }
+  },
+  "independent_inference": {
+    "status": "passed",
+    "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "environments": 4096,
+    "consecutive_steps": 5,
+    "reset_slots": 586,
+    "observation_max_abs_error": 0.0,
+    "command_max_abs_error": 0.0,
+    "device": "NVIDIA A100-SXM4-80GB",
+    "torch": "2.14.1+cu130",
+    "elapsed_s": 56.75508697703481,
+    "max_memory_allocated_bytes": 16647940608,
+    "max_memory_reserved_bytes": 20891828224,
+    "code_commit": "ecbbf2d3cc1ceac9776416778658489907a73565",
+    "core_commit": "e4b5c723dcc96be7ede18eb1277ef6ec447e2df0",
+    "versions": {
+      "torch": "2.14.1",
+      "numpy": "2.4.4",
+      "mujoco": "3.11.0",
+      "mujoco-warp": "3.11.0",
+      "warp-lang": "1.18.0"
+    },
+    "loaded_policy_source_sha256": {
+      "holomotion/scripts/evaluation/benchmark_checkpoint.py": "cb888ac583624931831dba9bd13feccfe07f3286cc648313bf3ad368aba162f5",
+      "holomotion/scripts/evaluation/supermimic_benchmark_policy.py": "286d6411f82ec4f42dd8914573bd5748c173edebbf56d1a04f2ec3f54877cc12",
+      "holomotion/src/algo/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/algo/supermimic/__init__.py": "2d6d06ef7a474898cad5812082b33a39fdc53b7581cd28b67c68b2f91711dede",
+      "holomotion/src/algo/supermimic/networks.py": "2a12359390a72bda4999a61aa6561d7286b6bbbcc264ba220e45ec02c331938d",
+      "holomotion/src/algo/supermimic/reference_router.py": "136aca3a06c062bc544cbce8ab2fd505a6225632d140b73159c80c393ec52ff3",
+      "holomotion/src/algo/supermimic/stage2_entmax.py": "a22f7a0f4e6ddcc22c68cbc8cef27d85a3fa2436726f8f51259198dcf62eca6c",
+      "holomotion/src/algo/supermimic/stage3.py": "bb81c74022be09efd37939b1a043bfec1906bc4533afd6d87ac12b0f7d2a92a0",
+      "holomotion/src/algo/supermimic/transformer.py": "91cb411a2e44a6c5ffa19d3e0d88a0431174e95477dc02aa98df14ab5802b2ce",
+      "holomotion/src/env/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/env/reference_tracking/__init__.py": "3af95261a768ff82591d5bdaefb58abbbe82605966f9333669b184a014f37af0",
+      "holomotion/src/env/reference_tracking/heft_recipe.py": "2fa4e14502cbf5c9582f84fbeddba66d8a556f9d464ac58e2faa1354adc72459",
+      "holomotion/src/env/reference_tracking/humanoid_gpt_paper.py": "e371ae61a977fdbc24cd8bc976d64f26e2e2a732117364e096dfea81545e7c99",
+      "holomotion/src/env/reference_tracking/kinematics.py": "f57e8145451a2da0539cb8409aeac38a1b4440e41828380b85addfec3f9b52a1",
+      "holomotion/src/env/reference_tracking/mdp.py": "0be067dff5cf471fd1bc43c810b94b4f8c6fea076464af1db52c9c9a04e351b1",
+      "holomotion/src/env/reference_tracking/motion.py": "d89be60cb779019a027f6483da60dedd8706d39d1186bd5458e854c70c8816ee",
+      "holomotion/src/env/reference_tracking/release_objective.py": "11efb66ebba483fb1f77d2a7059f1ff5aafa960afa4767e221369585c9fa9849",
+      "holomotion/src/env/reference_tracking/representation_observation.py": "c2b85cad739b82f5205632c9f50abdf6c5f67176b0e477a37f0d501d037a9f75",
+      "holomotion/src/env/reference_tracking/robot.py": "6aa9d362bcdc0d86f46e24eaacaff57144cb8efba291046321fc002ed21baec2",
+      "holomotion/src/env/reference_tracking/rotations.py": "c172c609567cc19723468b0abffc83597269490ce6382df987321286afc80e67",
+      "holomotion/src/env/reference_tracking/scalebfm_repo.py": "442b6a3888cbcaf7ce56db6bd4289ce4b2016d3cee6ac429bb2a3b69aa3e7137",
+      "holomotion/src/env/reference_tracking/sonic_release.py": "06bcae4ada2ad12d121a3a6739a02d9bd4f4d98680f8af1771b58f437fd40c6c",
+      "holomotion/src/env/reference_tracking/teleopit.py": "507e618ba907352b6bc545972c7fdd5b271f65a445da09784e5e4b1622f258ff",
+      "holomotion/src/modules/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/modules/network_modules.py": "d05a04690120afd1097c30ed078a9494c42e347047285c613079f33f288a502e"
+    }
+  },
+  "package_inference": {
+    "status": "passed",
+    "checkpoint_sha256": "52fdfe5676e06565ea6da842191ea43cdaabe5fb29fafa0dff2cb722e5c88b15",
+    "environments": 4096,
+    "consecutive_steps": 5,
+    "reset_slots": 586,
+    "observation_max_abs_error": 0.0,
+    "command_max_abs_error": 0.0,
+    "device": "NVIDIA A100-SXM4-80GB",
+    "torch": "2.14.1+cu130",
+    "loaded_policy_source_sha256": {
+      "holomotion/scripts/evaluation/benchmark_checkpoint.py": "cb888ac583624931831dba9bd13feccfe07f3286cc648313bf3ad368aba162f5",
+      "holomotion/src/env/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/env/reference_tracking/__init__.py": "3af95261a768ff82591d5bdaefb58abbbe82605966f9333669b184a014f37af0",
+      "holomotion/src/env/reference_tracking/robot.py": "6aa9d362bcdc0d86f46e24eaacaff57144cb8efba291046321fc002ed21baec2",
+      "holomotion/src/env/reference_tracking/rotations.py": "c172c609567cc19723468b0abffc83597269490ce6382df987321286afc80e67",
+      "holomotion/scripts/evaluation/supermimic_benchmark_policy.py": "286d6411f82ec4f42dd8914573bd5748c173edebbf56d1a04f2ec3f54877cc12",
+      "holomotion/src/algo/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/algo/supermimic/__init__.py": "2d6d06ef7a474898cad5812082b33a39fdc53b7581cd28b67c68b2f91711dede",
+      "holomotion/src/env/reference_tracking/heft_recipe.py": "2fa4e14502cbf5c9582f84fbeddba66d8a556f9d464ac58e2faa1354adc72459",
+      "holomotion/src/env/reference_tracking/humanoid_gpt_paper.py": "e371ae61a977fdbc24cd8bc976d64f26e2e2a732117364e096dfea81545e7c99",
+      "holomotion/src/env/reference_tracking/scalebfm_repo.py": "442b6a3888cbcaf7ce56db6bd4289ce4b2016d3cee6ac429bb2a3b69aa3e7137",
+      "holomotion/src/env/reference_tracking/sonic_release.py": "06bcae4ada2ad12d121a3a6739a02d9bd4f4d98680f8af1771b58f437fd40c6c",
+      "holomotion/src/env/reference_tracking/teleopit.py": "507e618ba907352b6bc545972c7fdd5b271f65a445da09784e5e4b1622f258ff",
+      "holomotion/src/env/reference_tracking/release_objective.py": "11efb66ebba483fb1f77d2a7059f1ff5aafa960afa4767e221369585c9fa9849",
+      "holomotion/src/env/reference_tracking/kinematics.py": "f57e8145451a2da0539cb8409aeac38a1b4440e41828380b85addfec3f9b52a1",
+      "holomotion/src/env/reference_tracking/motion.py": "d89be60cb779019a027f6483da60dedd8706d39d1186bd5458e854c70c8816ee",
+      "holomotion/src/env/reference_tracking/mdp.py": "0be067dff5cf471fd1bc43c810b94b4f8c6fea076464af1db52c9c9a04e351b1",
+      "holomotion/src/algo/supermimic/networks.py": "2a12359390a72bda4999a61aa6561d7286b6bbbcc264ba220e45ec02c331938d",
+      "holomotion/src/env/reference_tracking/representation_observation.py": "c2b85cad739b82f5205632c9f50abdf6c5f67176b0e477a37f0d501d037a9f75",
+      "holomotion/src/algo/supermimic/reference_router.py": "136aca3a06c062bc544cbce8ab2fd505a6225632d140b73159c80c393ec52ff3",
+      "holomotion/src/modules/__init__.py": "ec0b9ff3212c0162b4d58736ff5ded793cb4b0837ffa1ab5257c58be552a70eb",
+      "holomotion/src/modules/network_modules.py": "d05a04690120afd1097c30ed078a9494c42e347047285c613079f33f288a502e",
+      "holomotion/src/algo/supermimic/transformer.py": "91cb411a2e44a6c5ffa19d3e0d88a0431174e95477dc02aa98df14ab5802b2ce",
+      "holomotion/src/algo/supermimic/stage2_entmax.py": "a22f7a0f4e6ddcc22c68cbc8cef27d85a3fa2436726f8f51259198dcf62eca6c",
+      "holomotion/src/algo/supermimic/stage3.py": "bb81c74022be09efd37939b1a043bfec1906bc4533afd6d87ac12b0f7d2a92a0"
+    },
+    "source_check": {
+      "status": "passed",
+      "source_commit": "ecbbf2d3cc1ceac9776416778658489907a73565",
+      "files": 44
+    },
+    "versions": {
+      "mujoco": "3.11.0",
+      "mujoco-warp": "3.11.0",
+      "warp-lang": "1.18.0",
+      "torch": "2.14.1"
+    },
+    "native_source_manifest_sha256": "b894218c3bf7235cda5c535b0a1fce5951a7918cd0f03df2b3a9cec8f1af6198",
+    "elapsed_s": 28.40427029877901,
+    "max_memory_allocated_bytes": 16647940608,
+    "physical_gpu": 2,
+    "scope": "Independent package in a fresh environment; source closure matches the full evaluated pipeline."
+  },
+  "author_comparison": {
+    "issue": "https://github.com/MotionChallenge-Project/MotionChallenge-Core/issues/1",
+    "author_result_sha256": "cab010afbebde50af2ee08e11c672963291ed9bdec5c78975db28ee41a667cbe",
+    "rerun_result_sha256": "7472f1e49c1d8d5bbd11fc1d4ae2703915e21d9ef9ed34abcd69d6191c737057",
+    "success": {
+      "author": 32,
+      "rerun": 29,
+      "changed_classifications": [
+        {
+          "name": "g1/dance2_subject1.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 194.04
+        },
+        {
+          "name": "g1/fallAndGetUp1_subject1.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 36.76
+        },
+        {
+          "name": "g1/fallAndGetUp1_subject4.csv",
+          "author_success": true,
+          "rerun_success": false,
+          "author_failure_time_s": null,
+          "rerun_failure_time_s": 119.4
+        }
+      ]
+    },
+    "completion": {
+      "author": 0.9016649500602913,
+      "rerun": 0.8698024521157312
+    },
+    "metrics": {
+      "full.mpkpe_world_m": {
+        "unit": "mm",
+        "author": 920.6405449223328,
+        "rerun": 914.60349656537,
+        "delta": -6.037048356962615
+      },
+      "full.mpkpe_xy_aligned_m": {
+        "unit": "mm",
+        "author": 25.57432281881331,
+        "rerun": 25.891593430964488,
+        "delta": 0.3172706121511749
+      },
+      "full.mpkpe_xy_yaw_aligned_m": {
+        "unit": "mm",
+        "author": 23.14596422281872,
+        "rerun": 23.439674695380614,
+        "delta": 0.293710472561895
+      },
+      "full.joint_mae_rad": {
+        "unit": "rad",
+        "author": 0.059822495216283564,
+        "rerun": 0.059980247077866,
+        "delta": 0.00015775186158243498
+      },
+      "full.anchor_height_error_m": {
+        "unit": "native",
+        "author": 0.012244919904436413,
+        "rerun": 0.012429716676347636,
+        "delta": 0.0001847967719112234
+      },
+      "full.anchor_gravity_z_error": {
+        "unit": "native",
+        "author": 0.012139783291797488,
+        "rerun": 0.012407941512991284,
+        "delta": 0.00026815822119379516
+      },
+      "prefix.mpkpe_world_m": {
+        "unit": "mm",
+        "author": 819.8943646509153,
+        "rerun": 786.2604082786115,
+        "delta": -33.63395637230382
+      },
+      "prefix.mpkpe_xy_aligned_m": {
+        "unit": "mm",
+        "author": 25.015626354033472,
+        "rerun": 26.108849143738254,
+        "delta": 1.0932227897047821
+      },
+      "prefix.mpkpe_xy_yaw_aligned_m": {
+        "unit": "mm",
+        "author": 22.69137093997798,
+        "rerun": 23.14614609828186,
+        "delta": 0.45477515830388143
+      },
+      "prefix.joint_mae_rad": {
+        "unit": "rad",
+        "author": 0.05947636957341453,
+        "rerun": 0.06007633956883877,
+        "delta": 0.0005999699954242349
+      },
+      "prefix.anchor_height_error_m": {
+        "unit": "native",
+        "author": 0.011868947098490405,
+        "rerun": 0.012199479571533165,
+        "delta": 0.0003305324730427609
+      },
+      "prefix.anchor_gravity_z_error": {
+        "unit": "native",
+        "author": 0.01159890240224649,
+        "rerun": 0.012470821074568454,
+        "delta": 0.000871918672321963
+      }
+    }
+  }
+}

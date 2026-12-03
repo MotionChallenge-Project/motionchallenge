@@ -5,13 +5,24 @@ The site displays LAFAN1 and BONES-SEED evaluations under the shared MJWarp prot
 ## Build
 
 ~~~sh
-python sync_results.py --workspace /path/to/evaluation-workspace
 python -m unittest discover -s tests -v
 SITE_BASE_PATH='' python build.py
 python -m http.server 8768 --bind 127.0.0.1 --directory docs
 ~~~
 
-The workspace contains Core, independent model repositories and evaluation outputs under runs/. The importer checks complete cohorts, author-release provenance, original checkpoint hashes, all runtime execution fields, evaluator sources, model inference imports, simulator configuration and independent trace-verification receipts. Duplicate shared exports are excluded from official model entries. Publication checks bind every leaderboard value to its evidence digest and the current evaluation-source manifest.
+The workspace contains Core, independent model repositories and evaluation outputs under runs/. The importer checks complete cohorts, author-release provenance, original checkpoint hashes, all runtime execution fields, evaluator sources, model inference imports, simulator configuration and independent trace-verification receipts. Duplicate shared exports are excluded from official model entries. Publication checks bind every leaderboard value to its evidence digest and registered evaluator source revision.
+
+To add a submitted model without replacing existing result records:
+
+~~~sh
+python import_submission.py --model holomotion-v1-5-0 \
+  --repository /path/to/MotionChallenge-holomotion-v1-5-0 \
+  --run /path/to/verified-lafan-run --run /path/to/verified-seed-run
+~~~
+
+The model package supplies its catalog metadata, original checkpoint provenance,
+source manifest, inference receipts and author-result comparisons. The importer
+checks the candidate data before updating the catalog, evidence and leaderboard.
 
 BONES-SEED uses a feasibility-filtered subset of the original G1 motion data. Users download the original archive and apply the same public inclusion list of 129,561 motions for every model.
 

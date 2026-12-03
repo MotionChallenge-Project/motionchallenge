@@ -25,6 +25,22 @@ def validate(content,rows,models,tracks):
   if digest(protocol_path)!=track['protocol_sha256']:raise ValueError('Protocol digest mismatch')
   protocol=json.loads(protocol_path.read_text())
   run_compatibility.validate_run(evidence,evidence['runtime_snapshot'],model,core_manifest)
+  if model.get('evaluation_core_revision')!=evidence.get('evaluation_core_revision'):
+   raise ValueError('Evaluator revision binding mismatch')
+  if evidence.get('author_comparison'):
+   comparison=evidence['author_comparison']
+   if comparison['rerun_result_sha256']!=evidence['result_sha256']:
+    raise ValueError('Author comparison result mismatch')
+   if comparison['success']['rerun']!=evidence['summary']['success_count']:
+    raise ValueError('Author comparison success mismatch')
+   native=evidence['author_source_manifest']
+   for report_name in ('independent_inference','package_inference'):
+    report=evidence[report_name]
+    if report['status']!='passed' or report['checkpoint_sha256']!=evidence['checkpoint_sha256']:
+     raise ValueError('Inference receipt mismatch')
+    for name,expected in report['loaded_policy_source_sha256'].items():
+     if native['files_sha256'].get(name)!=expected:
+      raise ValueError('Author inference source mismatch')
   engine=evidence['engine']
   if engine['backend']!='mjwarp' or engine['substeps']!=4 or engine['njmax']!=4096 or engine['nconmax']!=100:raise ValueError('Unexpected simulator configuration')
   if engine['versions']!=protocol['engine_versions'] or engine['worlds']!=min(track['clip_count'],4096):raise ValueError('Unexpected engine versions or batch size')
