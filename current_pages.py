@@ -28,8 +28,6 @@ def render(content,models,tracks,rows,page,intro,gh):
   cards.append(f'<article class="model-card"><a class="model-card-image" href="/models/{name}/" aria-label="{e(m["display_name"],quote=True)}">{model_image(m)}</a><h3><a href="/models/{name}/">{e(m["display_name"])}</a></h3><p>{e(m.get("organization",""))}</p><p>{label}</p></article>')
   text=f'<p><strong>{label}</strong></p><p>{e(m["admission"].get("reason",""))}</p><p><a href="{m["adapter_repository"]}">Independent model repository ↗</a> · <a href="{m.get("author_source",runtime.get("source_repository",m["adapter_repository"]))}">Upstream model ↗</a></p>'
   if m.get('description'):text+='<p>'+e(m['description'])+'</p>'
-  if m.get('training_data'):
-   training=m['training_data'];text+='<h2>Training data</h2><p>'+e(training['description'])+'</p><p><a href="'+e(training['source'],quote=True)+'">Author documentation ↗</a></p>'
   text+=f'<h2>Checkpoint</h2><p>SHA256 <code>{runtime["weights_sha256"]}</code></p>'
   origin=m.get('checkpoint_origin',{})
   if origin.get('status')=='author_release_verified':
